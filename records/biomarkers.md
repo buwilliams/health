@@ -11,6 +11,7 @@ A test with many markers (blood work, DEXA) gets one row per marker, all with th
 
 | datetime | type | result | notes |
 |----------|------|--------|-------|
+| 2026-12-03 06:48 | waist | 45 in (114.3 cm) | Tape at the navel. First measurement; baseline. Waist ÷ height = 0.65. Grade: Needs attention |
 
 ## Type names
 

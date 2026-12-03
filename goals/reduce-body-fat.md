@@ -36,7 +36,7 @@ T4 is the guard: fat lost at the cost of muscle does not count. T5 is there beca
 | ID | Outcome | Measure | Baseline (date) | Target | By | Leading indicator | Status |
 |----|---------|---------|-----------------|--------|----|-------------------|--------|
 | O1 | Lower body fat % | DEXA scan | pending first scan | 15–18%, with milestones set after baseline | first check at the 12-week scan | Weekly average body weight | waiting for baseline |
-| O2 | Smaller waist | Tape at navel, on waking, weekly | pending | to set after baseline | first check at 12 weeks | Same | waiting for baseline |
+| O2 | Smaller waist | Tape at navel, on waking, weekly | 45 in / 114.3 cm (2026-12-03) | 34.5 in / 87.5 cm; first milestone under 41.5 in / 105 cm | milestone to date after the baseline fortnight | Same | baseline taken |
 | O3 | Lean mass held | DEXA scan, kg | pending first scan | no lower than baseline | every scan | Strength numbers, once training starts | waiting for baseline |
 
 All measurements go in [records/biomarkers.md](../records/biomarkers.md).
@@ -116,4 +116,5 @@ Reasoning and design choices are in [Diet strategy](../notes/diet-strategy.md).
 
 - 2026-12-03: created. Status proposed until the baseline fortnight begins.
 - 2026-12-03: body fat target set at 15–18%; the acceptance test passes at 18% (T2, O1).
+- 2026-12-03: waist baseline recorded: 45 in (114.3 cm).
 - 2026-12-03: simplified the composition aim to "protein at every meal"; other food specifics treated as noise.
