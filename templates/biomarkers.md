@@ -19,6 +19,7 @@ Add new ones here before first use.
 
 | Group | Types |
 |---|---|
+| Activity | `activity` (what and how long in the result; effort and anything notable in the notes) |
 | Daily / weekly | `weight`, `food-weight` (grams of food and weighed drinks for the day), `waist`, `resting-hr`, `blood-pressure`, `sleep-hours` |
 | Targets (DEXA, VO2 max test) | `body-fat-pct`, `lean-mass`, `vo2max` |
 | DEXA extras | `fat-mass`, `visceral-fat`, `bone-density` |
