@@ -243,7 +243,18 @@ Details that make the baseline trustworthy:
 
 Choices to make:
 - **Per meal or per day?** A per-meal limit needs no running total and is the simpler rule. A daily limit is more flexible but needs a tally.
-- **What crosses the scale?** Everything with calories, including snacks. Water, black coffee, and tea don't count.
+- **What crosses the scale?** Meals and snacks. Drinks are not weighed (see below).
+- **Liquids.** Only meals are weighed, not drinks. That leaves a gap: drink calories pass outside the boundary, and they fill people up less than the same calories eaten (~75%).
+  Options for closing it:
+  1. **Drinks are zero-calorie.** Water, black coffee, tea, diet drinks. The cleanest pairing: the scale covers food, one bright line covers drinks.
+  2. **Calorie drinks count as food and go on the scale.** They cost a lot of grams for what they give, so the rule discourages them without banning them.
+  3. **A fixed weekly allowance** outside the scale, e.g. a set number of alcoholic drinks.
+
+  Borderline items, by one test: **if I eat it with a spoon or it is part of the dish, it goes on the scale** (soup, sauces, milk on cereal, yoghurt);
+  if I drink it from a glass, the drinks rule applies (smoothies, shakes, juice, milk, lattes, alcohol).
+
+  During the two-week baseline, tally calorie drinks per day separately. If they turn out to be a large share of what I take in, that is its own finding.
+- **A side effect to know about:** water is heavy, so the boundary is harder on watery foods (soup, fruit, vegetables) than on dry ones (bread, crackers). This is the density issue again; trimming across the plate still applies.
 - **Away from home:** eyeball it, using what the scale has taught me, or take a fixed fraction of what is served.
 
 ## Before changing anything: find the pattern
