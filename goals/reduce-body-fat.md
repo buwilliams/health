@@ -19,12 +19,12 @@ Body fat % is one of my three target metrics ([SCM analysis](../notes/scm-body-c
 ## Acceptance tests
 
 Pass/fail checks that define "achieved". The goal is achieved when all pass.
-T2 and T3 need thresholds, which must be set after the baseline DEXA and **before** the cut begins.
+T2's threshold is set: 15% (decided 2026-12-03). T3's threshold must be set **before** the cut begins.
 
 | ID | Test (what, how, under what conditions) | Last run | Result |
 |----|------------------------------------------|----------|--------|
 | T1 | I tie both shoes while seated, without holding my breath or shifting to the side. | | not yet run |
-| T2 | Body fat % on DEXA (same machine, same conditions) is at or below ____%. | | threshold to set |
+| T2 | Body fat % on DEXA (same machine, same conditions) is at or below 15%. | | not yet run |
 | T3 | Waist, measured at the navel on waking, is at or below ____ cm (half my height is the commonly used line). | | threshold to set |
 | T4 | Lean mass (kg) on that same DEXA is no lower than at baseline. | | not yet run |
 | T5 | T2 and T3 still pass on a re-test 3 months after first passing. | | not yet run |
@@ -35,7 +35,7 @@ T4 is the guard: fat lost at the cost of muscle does not count. T5 is there beca
 
 | ID | Outcome | Measure | Baseline (date) | Target | By | Leading indicator | Status |
 |----|---------|---------|-----------------|--------|----|-------------------|--------|
-| O1 | Lower body fat % | DEXA scan | pending first scan | to set after baseline | first check at the 12-week scan | Weekly average body weight | waiting for baseline |
+| O1 | Lower body fat % | DEXA scan | pending first scan | 15%, with milestones set after baseline | first check at the 12-week scan | Weekly average body weight | waiting for baseline |
 | O2 | Smaller waist | Tape at navel, on waking, weekly | pending | to set after baseline | first check at 12 weeks | Same | waiting for baseline |
 | O3 | Lean mass held | DEXA scan, kg | pending first scan | no lower than baseline | every scan | Strength numbers, once training starts | waiting for baseline |
 
@@ -94,7 +94,7 @@ Reasoning and design choices are in [Diet strategy](../notes/diet-strategy.md).
 - [ ] Give ChatGPT Dots the check-in instructions (in the diet strategy note).
 - [ ] Decide: boundary per meal or per day.
 - [ ] Have the baseline DEXA during or before the baseline fortnight, so it reflects my starting point.
-- [ ] Set the thresholds for T2 and T3.
+- [ ] Set the threshold for T3, and milestones on the way to 15% once the baseline DEXA is in.
 - [ ] Fill in my own probabilities for P1 and P2 before the cut begins.
 - [ ] Run the 14-day baseline; compute the averages; set the boundary.
 - [ ] Book the 12-week DEXA on the same machine.
@@ -115,4 +115,5 @@ Reasoning and design choices are in [Diet strategy](../notes/diet-strategy.md).
 ## Update log
 
 - 2026-12-03: created. Status proposed until the baseline fortnight begins.
+- 2026-12-03: body fat target set at 15% (T2, O1).
 - 2026-12-03: simplified the composition aim to "protein at every meal"; other food specifics treated as noise.

@@ -283,6 +283,53 @@ The difference is in what counts as success: under the guard, "muscle held" pass
 
 - Sufficiency for physical health: two targets plus guard ~75%; three targets ~80%. A small gain now that grows with age.
 
+## Setting the targets
+
+### Body fat: 15% (decided 2026-12-03)
+
+Things to know about the number (unchecked priors):
+- **Its meaning depends on sex.** For a man, 15% is lean and athletic-looking. For a woman it is very lean, at the level of competitive athletes, and hard to hold.
+- **DEXA tends to read higher than other methods** (calipers, home scales, visual charts), often by several points (~75%).
+  A body that "looks 15%" by popular reference photos may scan nearer 18–20%. So 15% on DEXA is a more demanding target than it sounds. Decide whether the goal is the DEXA number or the look.
+- **The target fixes my goal weight once lean mass is known:** goal weight = fat-free mass ÷ 0.85. With 70 kg of fat-free mass, 15% body fat means about 82 kg.
+- **It is a long road from a high start:** at roughly 0.5 kg of fat a week, going from 30% to 15% takes on the order of 9–18 months. Milestones (e.g. 25%, 20%) keep the experiment loop fed.
+
+### VO2 max: how to choose
+
+VO2 max falls with age and differs by sex, so targets are set as a percentile for my age and sex, not as one number for everyone.
+
+| Level | Target | Why |
+|---|---|---|
+| Floor | Out of the bottom quarter for my age and sex | The largest drop in mortality risk comes from leaving the lowest fitness group (~80%) |
+| Solid | Above the median (50th percentile) | Clear further benefit |
+| Ambitious | Top quarter (75th percentile or above) | Benefit continues with no observed upper limit in the large studies (~70%) |
+
+What is realistic: previously untrained people typically gain around 15–20% in the first several months of consistent aerobic training,
+with wide individual variation (~75%). Fat loss adds more by arithmetic, since the figure is per kg: losing 10% of body weight raises it by about 11%.
+
+Method: take the baseline test result, find its percentile for my age and sex, and set the first target one band higher, to be reached in about 6 months. Then repeat.
+
+### Lean mass: how to choose
+
+Raw kilograms depend on height, so the comparison is made with height-adjusted measures the DEXA report supports:
+
+- **Fat-free mass index (FFMI):** fat-free mass in kg ÷ height in metres squared. Rough reference points for men: about 18–19 untrained, 20–22 trained, around 25 near the natural ceiling.
+  For women, roughly 15–17 untrained and 17–19 trained (~65% on these figures).
+- **Limb lean mass index:** lean mass in arms and legs ÷ height squared. This is the measure used to define age-related muscle loss;
+  the usual low-muscle cut-offs are about 7.0 for men and 5.5 for women (~75%). A sensible aim is to sit well clear of that line, at or above the median for my age.
+
+What is realistic: while losing fat, holding lean mass is already a good result. A beginner who trains with weights and eats enough protein
+can often add a kilogram or two in the first year even in a deficit (~65%); faster gain comes later, when not cutting.
+
+Method:
+1. **First 12 weeks:** target is lean mass no lower than baseline (already acceptance test T4 in the body-fat goal).
+2. **After the baseline DEXA:** compute FFMI and the limb index, see where they sit, and set a 12-month target in kg.
+3. **Strength as the working target between scans:** set specific lifts with the coach.
+
+### What is needed to set the numbers
+
+Age, sex, and height, plus the baseline DEXA and VO2 max results.
+
 ## Measurement decision: regular DEXA scans
 
 Decided 2026-12-03: body fat % and lean mass (kg) will be measured by regular DEXA scans. Results go in `records/`.
@@ -323,6 +370,7 @@ If the proxies and the scans disagree, that is a surprise for the framing loop.
 - 2026-12-03: tested whether the pair compresses VO2 max. It doesn't; VO2 max becomes a third metric.
 - 2026-12-03: first pass through the seven steps. Verdict: adopt, with a fitness companion and fast proxies.
 - 2026-12-03: tested two-number alternatives. Proposal: body fat % and VO2 max as targets, lean mass (kg) as a guard.
+- 2026-12-03: body fat target set at 15%; added the method for choosing VO2 max and lean mass targets.
 - 2026-12-03: decided to adopt all three as targets. Baseline plan in [baseline testing](baseline-testing.md).
 - 2026-12-03: compared three targets with two targets plus a guard.
 - 2026-12-03: decided on regular DEXA scans as the measurement method; added a scan protocol.
