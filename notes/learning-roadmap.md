@@ -121,7 +121,7 @@ Resources:
 
 ## Baseline: know where I'm starting
 
-Measure early so progress (or problems) are visible. Keep results in `private/`, which is excluded from the public repository.
+Measure early so progress (or problems) are visible. Keep results in `private/biomarkers.md`.
 
 - [ ] Sleep: average hours and consistency over two weeks
 - [ ] Activity: weekly minutes of moderate/vigorous exercise; strength sessions per week; daily steps

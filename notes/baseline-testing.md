@@ -110,7 +110,7 @@ VO2 max is a test to exhaustion. For someone untrained, it's worth a doctor's cl
 ## Forecast before the results arrive
 
 Before opening any result, write predictions for the main numbers (body fat %, lean mass, VO2 max, HbA1c, ApoB, RMR) with ranges.
-Scoring them shows how well I know my own body, and where my model is off. Keep these in `private/`, since they reveal the results.
+Scoring them shows how well I know my own body, and where my model is off. Keep these in `private/`, written before the results are opened.
 
 ## Retest rhythm (starting guess)
 

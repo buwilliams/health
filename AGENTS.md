@@ -9,7 +9,7 @@ A personal knowledge base of health research, written in Markdown. There is no c
 - `sources/`: summaries of individual studies, articles, books, or videos, one file each.
 - `goals/`: one file per goal, holding its outcomes, interventions, habits, and tasks.
 - `reviews/`: dated review notes for the feedback loop (e.g. `2026-12-10-weekly.md`).
-- `private/`: personal measurements, bloodwork, and medical results. Git-ignored; never commit or publish its contents.
+- `private/`: personal records: measurements, test results, the food diary, and local options. Despite the name, this folder is committed and public; the user has chosen to share this information (decided 2026-12-03).
   - `private/biomarkers.md`: the log of all measurements, one row each: datetime, type, result, notes. Format and type names are in `templates/biomarkers.md`. When the user reports a measurement, append a row there, using an existing type name.
 - `assets/`: images. `assets/framework.svg` is the workflow diagram shown in the README; update it when the framework's levels or loops change.
 - `templates/`: starting points for notes, sources, goals, reviews, and the biomarker log.
@@ -41,9 +41,8 @@ The project follows `notes/framework.md`: Frames → Goals → Outcomes → Inte
 
 These instructions apply to any AI assistant working in this repository (Claude Code, ChatGPT, and others). `CLAUDE.md` imports this file, so there is one set of rules.
 
-- Keep the GitHub repository up to date: after each set of changes, commit and push to `main` without asking. Never commit anything from `private/`.
-- This repository is public on GitHub. Put personal measurements, test results, and medical details in `private/`, and check before committing anything sensitive elsewhere.
-- `private/` exists only on the user's own machine. An assistant working through GitHub cannot see it and must not recreate its contents in the repository: no food diary entries, body measurements, test results, or location details in committed files.
+- Keep the GitHub repository up to date: after each set of changes, commit and push to `main` without asking.
+- This repository is public on GitHub, including `private/`. The user is happy to share their health data publicly. Still never commit account credentials, insurance or payment details, home address, or identifying details of other people.
 - Pull before editing and keep commits small, since more than one assistant may be working here.
 - Frames and questions come before answers. Before diving into a topic, help identify the frames and the right questions (see `notes/frames-and-questions.md`). Name the frame a claim or plan assumes, and offer alternatives.
 - The user reasons with superforecasting methods and their own epistemology. Give calibrated probabilities, base rates, and the strongest counter-evidence instead of one-sided summaries.
