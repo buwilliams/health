@@ -198,6 +198,23 @@ Assessment:
 
 Worth running as an experiment. It also suits the daily diary: "Today: about ___ g per meal".
 
+#### The method, stated simply
+
+Weight is the boundary; composition is left to intuition. Prepare the meal exactly as I like it, put it on the scale,
+and remove food until it meets the limit. Everything inside the boundary is free choice.
+
+What makes this version strong:
+- **Subtraction after free choice.** No planning, no forbidden foods, no arithmetic. The only act of discipline is taking some off, once, before eating.
+- **Removing a bit of everything keeps the proxy exact.** If the meal is trimmed proportionally, the mix is unchanged, so calories fall by the same percentage as the weight.
+  The method only drifts if what comes off is always the light food (the salad goes, the cheese stays). One habit covers it: trim across the plate, or trim the densest part first.
+- **The scale is a checkpoint.** "If it hasn't crossed the scale, I don't eat it" turns eating into a discrete event and rules out grazing, seconds, and eating from the package. That may matter as much as the weight limit itself (~60%).
+- **The feedback loop checks the intuition.** If my compositions drift denser over time, the weekly body-weight average stops falling and the boundary gets lowered. I never have to analyse why.
+
+Choices to make:
+- **Per meal or per day?** A per-meal limit needs no running total and is the simpler rule. A daily limit is more flexible but needs a tally.
+- **What crosses the scale?** Everything with calories, including snacks. Water, black coffee, and tea don't count.
+- **Away from home:** eyeball it, using what the scale has taught me, or take a fixed fraction of what is served.
+
 ## Before changing anything: find the pattern
 
 The best intervention depends on *where* the excess comes from. Typical patterns each call for a different fix:
@@ -218,5 +235,5 @@ evening snacking, drinks, restaurant and takeaway meals, portions at dinner, eat
 
 - 2026-12-03: first draft.
 - 2026-12-03: added the daily check-in and plan diary.
-- 2026-12-03: added weight of food as a candidate control, with its density flaw and repairs.
+- 2026-12-03: added weight of food as a candidate control, with its density flaw and repairs; then the simple form: free composition, trim to a weight boundary.
 - 2026-12-03: decided to use ChatGPT Dots as the daily check-in driver.
