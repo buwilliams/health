@@ -210,6 +210,21 @@ What makes this version strong:
 - **The scale is a checkpoint.** "If it hasn't crossed the scale, I don't eat it" turns eating into a discrete event and rules out grazing, seconds, and eating from the package. That may matter as much as the weight limit itself (~60%).
 - **The feedback loop checks the intuition.** If my compositions drift denser over time, the weekly body-weight average stops falling and the boundary gets lowered. I never have to analyse why.
 
+The condition it rests on: **normal food, eaten normally, with a weight cutoff.** The weight is a boundary, never a target to optimise.
+Anything done to hit the number (topping up with olive oil, swapping in denser food) breaks it, per Goodhart's law.
+
+Compared with portion-control containers:
+
+| | Weight boundary | Containers |
+|---|---|---|
+| Works for mixed dishes (stews, pasta, stir-fries) | Yes | Poorly: food must be sorted into categories |
+| Equipment | A kitchen scale and normal plates | A set of special containers |
+| Adjustable | In small steps, e.g. 5% lower | Only by whole containers |
+| Thinking required | One number | Classifying each food |
+| Guides composition | No, left to intuition | Yes, which helps people whose intuition is poor |
+
+I know of no trial comparing the two directly.
+
 Choices to make:
 - **Per meal or per day?** A per-meal limit needs no running total and is the simpler rule. A daily limit is more flexible but needs a tally.
 - **What crosses the scale?** Everything with calories, including snacks. Water, black coffee, and tea don't count.
