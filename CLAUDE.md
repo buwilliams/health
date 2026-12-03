@@ -10,6 +10,7 @@ A personal knowledge base of health research, written in Markdown. There is no c
 - `goals/`: one file per goal, holding its outcomes, interventions, habits, and tasks.
 - `reviews/`: dated review notes for the feedback loop (e.g. `2026-12-10-weekly.md`).
 - `private/`: personal measurements, bloodwork, and medical results. Git-ignored; never commit or publish its contents.
+- `assets/`: images. `assets/framework.svg` is the workflow diagram shown in the README; update it when the framework's levels or loops change.
 - `templates/`: starting points for notes, sources, goals, and reviews.
 
 ## Framework
@@ -17,7 +18,9 @@ A personal knowledge base of health research, written in Markdown. There is no c
 The project follows `notes/framework.md`: Frames → Goals → Outcomes → Interventions → Habits/Tasks, with a feedback loop.
 
 - Every habit or task must trace up to an intervention, an outcome, and a goal. Point out any that don't.
-- Outcomes need a measure, baseline, target, and date. Interventions are hypotheses with a logged prediction and stop criteria.
+- Every goal needs specific pass/fail acceptance tests, written before work starts. Don't mark a goal achieved unless all of them pass.
+- Outcomes need a measure, baseline, target, and date. Interventions are experiments: each needs a hypothesis, a logged prediction, a baseline, a protocol (its habits and tasks), a fixed duration, stop criteria, and a verdict at the end.
+- Two feedback loops run from habit and task results: the experiment loop (back to the intervention) and the framing loop (back to the frames). When an experiment ends, ask whether the result was surprising and, if so, raise it for the frames.
 - The framework is expected to evolve. When a review changes a goal, the frames, or the framework itself, record the change and the reason in that file's update log.
 
 ## Conventions
@@ -34,6 +37,7 @@ The project follows `notes/framework.md`: Frames → Goals → Outcomes → Inte
 
 ## Working with Claude
 
+- Keep the GitHub repository up to date: after each set of changes, commit and push to `main` without asking. Never commit anything from `private/`.
 - This repository is public on GitHub. Put personal measurements, test results, and medical details in `private/`, and check before committing anything sensitive elsewhere.
 - Frames and questions come before answers. Before diving into a topic, help identify the frames and the right questions (see `notes/frames-and-questions.md`). Name the frame a claim or plan assumes, and offer alternatives.
 - The user reasons with superforecasting methods and their own epistemology. Give calibrated probabilities, base rates, and the strongest counter-evidence instead of one-sided summaries.

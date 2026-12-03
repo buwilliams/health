@@ -1,0 +1,259 @@
+---
+title: Body composition as a Success Compression Metric
+created: 2026-12-03
+updated: 2026-12-03
+tags: [scm, body-composition, framing]
+status: draft
+---
+
+# Body composition as a Success Compression Metric
+
+## Question
+
+Can body fat % and lean muscle mass (kg) serve as a Success Compression Metric (SCM) for health,
+letting me skip most of the analysis and manage two numbers?
+
+Method: the seven steps from [The Metrics That Contain Their Causes](https://buddy-williams.com/writings/scm-methodology).
+
+## Summary
+
+A strong candidate for the **physical** side, with two additions needed. Factual claims below are unchecked priors until sourced.
+
+- Confidence that the pair is the best available compression of physical health for my situation: ~70%.
+- Confidence that it is enough on its own, with no companion metric: ~20%.
+- Confidence that body fat % + lean mass (kg) + VO2 max is a sound three-number set for physical health: ~75%.
+- What would change my mind: evidence that fitness adds little once body composition is accounted for; or finding that I can't measure the pair precisely enough to steer by.
+
+The two additions:
+1. **Aerobic fitness is not absorbed.** It needs its own number.
+2. **The pair is slow and noisy to measure.** It works as the outcome, but can't be the weekly steering signal. Waist and strength are the fast stand-ins.
+
+## The seven steps
+
+### 1. Outcome
+
+Physical and mental health good enough to think well and live freely, now and at 70+.
+Note that this is wider than the candidate: the pair is aimed at physical health.
+
+### 2. Causal bag
+
+Energy balance, diet quality, protein, resistance training, aerobic activity, daily movement, sleep,
+stress, alcohol, smoking, social support, environment, mood and mental health, hormones, age,
+genetics, medications, preventive care.
+
+### 3. Candidates
+
+- **Body fat % plus lean mass in kg** (this note)
+- Waist-to-height ratio (cheap proxy for abdominal fat)
+- VO2 max (aerobic fitness)
+- Strength (e.g. grip, or a few standard lifts)
+- Minutes in active environments (from the essay: a behaviour-level candidate)
+
+### 4. Dependency absorption
+
+Does a sustained good value (low fat, high lean mass) imply the dependency was handled?
+
+| Dependency | Absorbed? | Why |
+|---|---|---|
+| Energy balance | Yes | Fat can't fall without it |
+| Protein intake | Yes | Lean mass can't be kept or built in a deficit without it |
+| Resistance training | Yes | The main honest route to more lean mass |
+| Daily movement | Partly | Helps energy balance, but diet alone can do the job |
+| Sleep | Partly | Poor sleep makes fat loss and muscle retention harder (~70%), but doesn't prevent them |
+| Stress, alcohol | Partly | Both work against the numbers, neither is ruled out by them |
+| Environment, social support | Partly | Sustained values suggest the surroundings cooperate |
+| Aerobic fitness | **No** | Lifting plus diet can reshape the body with almost no cardio |
+| Diet quality (fibre, micronutrients) | **No** | Body composition responds to calories and protein, not food quality |
+| Mental health | **No** | Can improve, stay flat, or worsen while the numbers improve |
+| Smoking, other harms | **No** | Smoking tends to lower weight |
+| Preventive care, genetic risks | **No** | LDL cholesterol, blood pressure, and cancers can be poor in a lean body |
+
+### 5. Upstream and downstream
+
+- **Upstream (what good values certify):** energy balance, protein, and training were in order for months. Strong.
+- **Downstream (what good values make likely):**
+  - Less abdominal fat → better blood sugar control, blood pressure, and triglycerides; lower risk of diabetes, heart disease, and sleep apnoea (~85%).
+  - More muscle → strength, better glucose handling, protection against frailty later (~80%).
+  - Macro function: bending, stairs, the shoe test.
+  - Cognition: indirect and uncertain (~50% that the effect is noticeable to me).
+
+Strong in both directions, which the essay says is the mark of a good candidate.
+
+### 6. Compression ratio
+
+Of 18 items in the bag: roughly 3 fully absorbed, 5 partly, 10 not or out of reach (age, genetics).
+For the items I can act on, the pair lets me stop separately managing calories, protein, and training volume: those become means, judged by whether the numbers move.
+
+### 7. Intervention test
+
+Does pushing the metric bring the outcome? It depends on how it is pushed.
+
+| Way of moving the number | Outcome follows? |
+|---|---|
+| Moderate deficit, protein, resistance training | Yes. This is the real thing. |
+| Liposuction | No. Removes fat under the skin without improving metabolic health (~85%). The sauna case. |
+| Crash dieting | Fat % may fall, but lean mass falls too. **Caught by the second metric.** |
+| GLP-1 drugs | Mostly yes for heart and metabolic outcomes (~80%), but a substantial share of the weight lost is lean mass unless training and protein protect it. Partly caught by the second metric. |
+| Anabolic steroids | Lean mass rises while heart risk worsens. A forged certificate. |
+| Dehydration before measuring | Moves the reading, not the body. Measurement gaming. |
+
+The pairing is the clever part: fat alone is easy to game, and lean mass is the guard. The cheapest
+honest way to lower fat while holding or raising lean mass is to do the real work. Verdict: **passes**, for honest routes.
+
+## Effect at the micro scale
+
+Suspicion: changing body composition has profound effects at the cellular level. My prior agrees (~80%),
+for one main reason: **fat and muscle are not passive tissue. Both act as hormone-producing organs
+that signal to cells throughout the body.** That makes body composition one of the strongest known
+links between the macro and micro scales. All claims here are unchecked priors.
+
+| Micro process | Expected effect of less abdominal fat, more muscle | Confidence |
+|---|---|---|
+| Chronic inflammation | Abdominal fat releases inflammatory signals; losing it lowers background inflammation | ~85% |
+| Insulin sensitivity | Fat stored in the liver and muscle blocks insulin's action; it clears early in weight loss. Muscle is the body's main sink for blood sugar | ~85% |
+| Hormones | Fat tissue alters sex hormones and appetite signalling; these shift toward normal as fat falls | ~75% |
+| Mitochondria (cell energy) | More and better-working mitochondria, but mainly from the *training*, not the composition itself | ~85% |
+| Muscle signalling | Working muscle releases signalling molecules that act on fat, liver, and brain; specific molecules are still debated | ~65% |
+| Cancer risk | Excess fat is linked to higher risk of a number of cancers; how much risk reverses with fat loss is less clear | ~80% link, ~50% reversal |
+| Cellular ageing | Obesity is associated with faster biological ageing markers and more worn-out "senescent" cells in fat. Whether fat loss reverses this is uncertain | ~65% link, ~40% reversal |
+| Brain | Lower inflammation, better blood sugar control, better sleep (less apnoea), plus growth factors released by exercise | ~60% for a noticeable effect |
+
+Three cautions:
+
+1. **The route matters as much as the destination.** Many of the micro benefits come from the process
+   (exercise, a modest energy deficit), not from the end state. Liposuction is the proof: same fat removed,
+   little metabolic benefit. So the micro picture depends on the intervention test being passed honestly.
+2. **It is not "lower is always better."** Very low body fat disrupts hormones, immunity, and bone. The relationship is U-shaped; the target is a healthy range, not a minimum.
+3. **A known tension.** Building muscle and the cell-recycling processes linked to longevity in animal studies
+   pull on the same growth pathway in opposite directions. In humans, the evidence favours having more muscle and strength (~75%), but this is worth a note of its own.
+
+What stays untouched at the micro scale: inherited risks (e.g. high LDL cholesterol), DNA damage from
+smoking or sun, infections, and most of what screening exists to catch.
+
+Implication for the frames: body composition is a macro-scale measure that certifies a large part of
+the micro-scale picture. It may be the best single bridge between the two scales, which strengthens the case for it as an SCM.
+
+## Where it breaks down
+
+### Lean mass must be absolute, not a percentage
+
+The second metric is lean mass in **kg**. That matters: as a percentage, lean mass is roughly 100 minus fat %,
+so it would rise with fat loss even if muscle were lost, and the guard would fail. In kg it is independent of fat and does its job.
+
+Two practical points:
+- A trustworthy kg figure needs a DEXA scan; home scales estimate it poorly.
+- **Strength** is a useful weekly stand-in between scans: cheap, precise, and probably a better predictor of later health than muscle size (~70%).
+
+### Aerobic fitness is outside the compression
+
+The claim that the pair "impacts cardiovascular health" is right for risk factors (blood pressure, blood sugar, triglycerides).
+It is not right for fitness itself: the heart and lungs' capacity is trained by aerobic work, and it predicts
+mortality strongly and partly independently of fatness (~80%). A lean, muscular person can be unfit.
+
+#### Does the pair compress VO2 max?
+
+Partly, and mostly by arithmetic. Verdict: keep VO2 max as a separate metric (~85%).
+
+VO2 max is usually reported per kilogram of body weight (ml/kg/min), so it has two parts:
+
+- **The denominator (body weight): absorbed.** Losing fat raises the figure with no change to heart or lungs.
+  Example: 3.0 litres of oxygen per minute at 100 kg is 30 ml/kg/min. Lose 10 kg of fat and it is 33.3, an 11% gain from the maths alone.
+- **The numerator (how much oxygen the body can deliver and use): not absorbed.** It depends on the heart's pumping
+  capacity, blood volume, the fine blood vessels in muscle, and mitochondria. These adapt to aerobic training.
+  Resistance training gives small gains in untrained people (~60%) and little after that.
+
+So a good body-composition result certifies perhaps a third of what VO2 max measures (rough guess), and
+the missing part is the part that matters most for the heart.
+
+The reverse doesn't work either: a high VO2 max per kg partly certifies low fat, but says little about strength or muscle.
+
+As an SCM candidate in its own right, VO2 max does well:
+- Upstream: certifies months of regular aerobic work, and partly sleep and recovery.
+- Downstream: among the strongest predictors of mortality and heart disease (~80%); plausible link to brain health (~60%).
+- Intervention test: passes cleanly. It is hard to raise without doing the training.
+- Weakness: like body composition, slow to change and imprecise to measure outside a lab. Watch estimates can be off by several points. Field tests (a timed run or walk) are a repeatable middle ground.
+
+Conclusion: the honest minimum looks like **three numbers: body fat %, lean mass (kg), and VO2 max.**
+Each covers a gap in the others, and together they are much harder to game than any one alone.
+
+### Measurement
+
+- Home scales that estimate body fat by electrical impedance can be off by several percentage points and swing with hydration. Monthly change is often smaller than the error.
+- DEXA scans are better but cost money, differ between machines, and count water and organs as "lean".
+- Result: the pair can confirm progress over a quarter. It cannot tell me whether this week worked.
+  The essay's own software example prizes short feedback loops; this metric has a long one.
+
+Cheaper, steadier stand-ins: waist measurement (tape, weekly average) for fat, strength numbers for lean mass.
+
+### Goodhart
+
+Targeting body composition has known failure modes: obsessive tracking, disordered eating, chasing the reading.
+The mental-health half of the outcome is not absorbed and could be harmed by the target itself. It needs a floor check.
+
+### It compresses what to track, not what to do
+
+The essay says an SCM spares me from *modelling* the dependencies separately. It doesn't perform them.
+Calories, protein, training, and sleep still have to happen. What changes is that I no longer need a
+theory of each: I run experiments and keep whatever moves the numbers.
+
+## Proposal
+
+Use the shortcut, with a fitness companion and fast proxies:
+
+| Role | Metric | Measured |
+|---|---|---|
+| Outcome SCM: fat | Body fat % by DEXA, with waist-to-height ratio as the frequent proxy | DEXA every 3–6 months; waist weekly |
+| Outcome SCM: lean | Lean mass in kg by DEXA, with strength on a few standard lifts as the frequent proxy | DEXA every 3–6 months; strength weekly |
+| Companion: fitness | VO2 max estimate, or a timed walk/run and resting heart rate | Monthly |
+| Floor checks (not targets) | Mood (PHQ-9, GAD-7), sleep hours, bloodwork, blood pressure | Monthly to yearly |
+| Behaviour-level SCM | Minutes in active environments (the essay's fitness example) | Weekly |
+
+The last row is worth noticing. Body composition is an outcome-level compression: slow, but it certifies.
+Minutes in active environments is an intervention-level compression: fast, and I can grip it directly.
+One is the target; the other is the lever. It also sits in the "space" frame: change the environment, and the habits follow.
+
+How this fits the [framework](framework.md): the SCM pair fills the **Outcomes** slot. It replaces most of the
+[learning roadmap](learning-roadmap.md)'s upfront study with experiments judged by whether the numbers move.
+The feedback loops stay; per the essay, an SCM is a conjecture with a shelf life, so "do the numbers still pull the outcome?" becomes a standing question for the framing loop.
+
+## Measurement decision: regular DEXA scans
+
+Decided 2026-12-03: body fat % and lean mass (kg) will be measured by regular DEXA scans. Results go in `private/`.
+
+Why it suits the SCM: DEXA gives both numbers from one scan, and is hard to fool compared with a home scale.
+Most body-composition scans also report three useful extras (to confirm with the provider):
+- **Visceral fat estimate:** the abdominal fat that matters most at the micro scale.
+- **Lean mass by region:** arms and legs separately from the trunk, which is closer to actual muscle than whole-body lean mass.
+- **Bone density:** a capacity that is otherwise invisible.
+
+Protocol, so that scans are comparable (unchecked priors on the details):
+- **Same machine, same facility** every time. Different machines can disagree by more than a quarter's real change.
+- **Same conditions:** morning, fasted, normally hydrated, no hard exercise the day before, same light clothing.
+  Lean mass includes water, so a salty meal, a hard workout, or dehydration shifts the reading.
+- **Interval: about every 12 weeks** to start. Shorter than that, real change is likely smaller than the scan's error. A 12-week gap also matches the length of one experiment.
+- **Read trends, not single scans.** Small differences between two scans (roughly under 1 kg of lean mass or 1 point of fat %) may be noise.
+- Radiation dose is very low, well under a day of natural background exposure (~90%).
+
+Between scans, the weekly proxies (waist, strength) carry the experiment loop; each scan then confirms or contradicts them.
+If the proxies and the scans disagree, that is a surprise for the framing loop.
+
+## Open questions
+
+- [ ] Source the unchecked claims above (liposuction, fitness vs fatness, GLP-1 and lean mass, impedance scale error, strength vs muscle size).
+- [ ] Find a DEXA provider and book the baseline scan; confirm it reports visceral fat, regional lean mass, and bone density.
+- [ ] Source the DEXA protocol details (precision, smallest detectable change, radiation dose).
+- [ ] What are my baseline numbers? (keep in `private/`)
+- [ ] What target ranges make sense for my age and sex?
+- [ ] Source the VO2 max claims (mortality link, effect of resistance training, accuracy of watch estimates).
+- [ ] Which VO2 max measure will I use: lab test, field test, or watch estimate?
+- [ ] Source the micro-scale table, starting with inflammation, insulin sensitivity, and cellular ageing.
+- [ ] Muscle growth vs longevity pathways: how real is the tension in humans?
+- [ ] What compresses mental health? Candidates to test with the same seven steps.
+
+## Update log
+
+- 2026-12-03: added the micro-scale effects section.
+- 2026-12-03: tested whether the pair compresses VO2 max. It doesn't; VO2 max becomes a third metric.
+- 2026-12-03: first pass through the seven steps. Verdict: adopt, with a fitness companion and fast proxies.
+- 2026-12-03: decided on regular DEXA scans as the measurement method; added a scan protocol.
+- 2026-12-03: corrected the second metric to lean mass in kg (as intended), which removes the percentage-redundancy objection.

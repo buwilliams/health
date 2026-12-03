@@ -12,33 +12,52 @@ frames: []      # e.g. [macro, space]
 
 What it's for, and which frames it comes from (micro / macro, space / time).
 
+## Acceptance tests
+
+Pass/fail checks that define "achieved". Binary, observable, specific about conditions, written before starting.
+The goal is achieved when all pass.
+
+| ID | Test (what, how, under what conditions) | Last run | Result |
+|----|------------------------------------------|----------|--------|
+| T1 | | | not yet run |
+
 ## Outcomes
 
 | ID | Outcome | Measure | Baseline (date) | Target | By | Leading indicator | Status |
 |----|---------|---------|-----------------|--------|----|-------------------|--------|
 | O1 | | | | | | | |
 
-## Interventions
+## Interventions (experiments)
 
 ### I1: 
 
 - **Targets outcome(s):** O1
-- **Hypothesis:** if I ..., then ... because ...
+- **Hypothesis:** if I ..., then ... will change by about ... because ...
 - **Evidence:** ([source](../sources/file.md))
 - **Prediction:** P = __ that ... by ... (logged in [predictions](../notes/predictions.md) as #__)
-- **Trial length:**
-- **Stop or change if:**
-- **Status:** proposed  # proposed | running | kept | dropped
+- **Baseline:** measured from ____ to ____: 
+- **Measures:** outcome: ; leading indicator: ; adherence: 
+- **Duration:** ____ to ____
+- **Stop early if:**
+- **Status:** proposed  # proposed | baseline | running | kept | adjusted | dropped | inconclusive
 
-**Habits**
+**Protocol: habits**
 
 | Habit | Cue (when / where) | Frequency | Started |
 |-------|--------------------|-----------|---------|
 | | | | |
 
-**Tasks**
+**Protocol: tasks**
 
 - [ ] 
+
+**Result** (fill in at the end)
+
+- Adherence: __%
+- Outcome: baseline __ → end __ (predicted __)
+- Verdict: keep | adjust | drop | inconclusive
+- Prediction score (Brier):
+- Surprised? What does this say about my model or frames?
 
 ## Update log
 

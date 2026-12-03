@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Health framework workflow</title>
+  <desc id="d">Frames lead to Goals, then Outcomes, then Interventions, then Habits and Tasks. An experiment loop feeds results from Habits and Tasks back to Interventions. A framing loop feeds results back to Outcomes, Goals, and Frames.</desc>
+  <rect x="1" y="1" width="998" height="398" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+
+  <text x="500" y="44" text-anchor="middle" font-size="20" font-weight="600" fill="#1f2328">From frames to habits</text>
+  <text x="500" y="68" text-anchor="middle" font-size="13" fill="#57606a">Each level is a bet on the one before it. Two feedback loops check the bets against what actually happens.</text>
+
+  <!-- boxes -->
+  <g font-size="17" font-weight="600" fill="#1f2328" text-anchor="middle">
+    <rect x="20" y="100" width="160" height="84" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="100" y="137">Frames</text>
+    <rect x="220" y="100" width="160" height="84" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+    <text x="300" y="137">Goals</text>
+    <rect x="420" y="100" width="160" height="84" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+    <text x="500" y="137">Outcomes</text>
+    <rect x="620" y="100" width="160" height="84" rx="10" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+    <text x="700" y="137">Interventions</text>
+    <rect x="820" y="100" width="160" height="84" rx="10" fill="#f6f8fa" stroke="#57606a" stroke-width="1.5"/>
+    <text x="900" y="137">Habits / Tasks</text>
+  </g>
+  <g font-size="12" fill="#57606a" text-anchor="middle">
+    <text x="100" y="160">scale and context</text>
+    <text x="300" y="160">with acceptance tests</text>
+    <text x="500" y="160">measure, target, date</text>
+    <text x="700" y="160">run as experiments</text>
+    <text x="900" y="160">the protocol</text>
+  </g>
+
+  <!-- forward arrows -->
+  <g stroke="#57606a" stroke-width="1.5">
+    <line x1="182" y1="142" x2="208" y2="142"/>
+    <polygon points="218,142 207,136.5 207,147.5" fill="#57606a" stroke="none"/>
+    <line x1="382" y1="142" x2="408" y2="142"/>
+    <polygon points="418,142 407,136.5 407,147.5" fill="#57606a" stroke="none"/>
+    <line x1="582" y1="142" x2="608" y2="142"/>
+    <polygon points="618,142 607,136.5 607,147.5" fill="#57606a" stroke="none"/>
+    <line x1="782" y1="142" x2="808" y2="142"/>
+    <polygon points="818,142 807,136.5 807,147.5" fill="#57606a" stroke="none"/>
+  </g>
+
+  <!-- experiment loop -->
+  <path d="M870 186 V236 H700 V198" fill="none" stroke="#0f766e" stroke-width="2"/>
+  <polygon points="700,188 694.5,199 705.5,199" fill="#0f766e"/>
+  <text x="785" y="258" text-anchor="middle" font-size="13" font-weight="600" fill="#0f766e">Experiment loop</text>
+  <text x="785" y="276" text-anchor="middle" font-size="12" fill="#57606a">keep, adjust, or drop</text>
+
+  <!-- framing loop -->
+  <path d="M930 186 V316 H100 V198" fill="none" stroke="#4f46e5" stroke-width="2"/>
+  <polygon points="100,188 94.5,199 105.5,199" fill="#4f46e5"/>
+  <path d="M500 316 V198" fill="none" stroke="#4f46e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="500,188 494.5,199 505.5,199" fill="#4f46e5"/>
+  <path d="M300 316 V198" fill="none" stroke="#4f46e5" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="300,188 294.5,199 305.5,199" fill="#4f46e5"/>
+  <text x="500" y="342" text-anchor="middle" font-size="13" font-weight="600" fill="#4f46e5">Framing loop</text>
+  <text x="500" y="362" text-anchor="middle" font-size="12" fill="#57606a">Did the result surprise me? Revise the measures, the goals, or the frames.</text>
+</svg>
