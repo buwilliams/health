@@ -12,6 +12,8 @@ A test with many markers (blood work, DEXA) gets one row per marker, all with th
 | datetime | type | result | notes |
 |----------|------|--------|-------|
 | 2026-12-03 06:48 | waist | 45 in (114.3 cm) | Tape at the navel. First measurement; baseline. Waist ÷ height = 0.65. Grade: Needs attention |
+| 2026-12-03 06:54 | weight | 223 lb (101.2 kg) | Home scale, morning. First measurement; baseline. BMI 32.9 |
+| 2026-12-03 06:54 | body-fat-pct | 39% | Home scale estimate (electrical impedance), not DEXA; can be off by several points. Grade: Needs attention |
 
 ## Type names
 

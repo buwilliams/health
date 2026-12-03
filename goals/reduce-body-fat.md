@@ -35,11 +35,35 @@ T4 is the guard: fat lost at the cost of muscle does not count. T5 is there beca
 
 | ID | Outcome | Measure | Baseline (date) | Target | By | Leading indicator | Status |
 |----|---------|---------|-----------------|--------|----|-------------------|--------|
-| O1 | Lower body fat % | DEXA scan | pending first scan | 15–18%, with milestones set after baseline | first check at the 12-week scan | Weekly average body weight | waiting for baseline |
+| O1 | Lower body fat % | DEXA scan | pending first scan (home scale estimate: 39% on 2026-12-03) | 15–18%, with milestones set after baseline | first check at the 12-week scan | Weekly average body weight | waiting for baseline |
 | O2 | Smaller waist | Tape at navel, on waking, weekly | 45 in / 114.3 cm (2026-12-03) | 34.5 in / 87.5 cm; first milestone under 41.5 in / 105 cm | milestone to date after the baseline fortnight | Same | baseline taken |
 | O3 | Lean mass held | DEXA scan, kg | pending first scan | no lower than baseline | every scan | Strength numbers, once training starts | waiting for baseline |
 
 All measurements go in [records/biomarkers.md](../records/biomarkers.md).
+
+## Starting point (2026-12-03)
+
+| Measure | Value | Source |
+|---|---|---|
+| Weight | 223 lb (101.2 kg) | Home scale |
+| Body fat | about 39% | Home scale estimate; DEXA to confirm |
+| Waist | 45 in (114.3 cm) | Tape at navel |
+| Height | 5 ft 9 in (175.3 cm) | |
+
+What the targets imply, **if the 39% estimate is right** (the DEXA will replace these figures):
+
+| | Now | At 18% body fat | At 15% body fat |
+|---|---|---|---|
+| Fat-free mass | about 136 lb (61.7 kg) | held | held |
+| Fat mass | about 87 lb (39.4 kg) | 30 lb (13.5 kg) | 24 lb (10.9 kg) |
+| Body weight | 223 lb (101.2 kg) | about 166 lb (75 kg) | about 160 lb (73 kg) |
+| Weight to lose | | about 57 lb (26 kg) | about 63 lb (29 kg) |
+
+- Fat-free mass index now: about 20, in the "Good" band. Holding it is the aim.
+- Some lean mass is normally lost along with fat, so the real goal weight may be a little lower than shown.
+- At a sustainable 1–1.5 lb a week this is roughly 9–14 months of steady loss; allowing for slowdowns and breaks, 12–24 months is the honest range (~65%).
+
+Milestones on the way to T2 (by DEXA): under 30%, under 25%, then 18%.
 
 ## Interventions (experiments)
 
@@ -117,4 +141,5 @@ Reasoning and design choices are in [Diet strategy](../notes/diet-strategy.md).
 - 2026-12-03: created. Status proposed until the baseline fortnight begins.
 - 2026-12-03: body fat target set at 15–18%; the acceptance test passes at 18% (T2, O1).
 - 2026-12-03: waist baseline recorded: 45 in (114.3 cm).
+- 2026-12-03: weight (223 lb) and home-scale body fat estimate (39%) recorded; added starting point and what the targets imply.
 - 2026-12-03: simplified the composition aim to "protein at every meal"; other food specifics treated as noise.
