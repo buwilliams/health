@@ -148,8 +148,55 @@ Candidates to run through the seven steps:
 | Protein grams per day | Satiety, lean-mass protection, meal structure |
 | Number of trigger foods kept in the house | Food environment, impulse eating |
 | Meals eaten at home per week | Portions, processing, planning |
+| Weight of food per day (see below) | Portions, and calories if the mix is stable |
 
 My first guess is that the first two together cover most of it (~55%).
+
+### Candidate: weight of food eaten
+
+Idea (2026-12-03): weigh each meal and hold to a fixed weight of food, as a proxy for portion control.
+No calorie or macro counting. With a varied diet held for a year, it might be enough.
+
+Why it is attractive:
+- **One number, no lookup.** A plate on a kitchen scale takes seconds. Calorie counting needs every ingredient identified and estimated.
+- **The thing it replaces is not precise either.** People under-report what they eat by a wide margin, and labels carry error (~80%).
+- **It matches how people eat.** Research on energy density suggests people tend to eat a fairly steady weight of food from day to day, more than a steady number of calories (~70%).
+
+The flaw is energy density, which varies about thirtyfold between foods (approximate figures):
+
+| Food | Calories per gram | Calories in 500 g |
+|---|---|---|
+| Vegetables | 0.2–0.5 | 100–250 |
+| Fruit | 0.5–0.7 | 250–350 |
+| Cooked grains, potatoes, lean meat, fish | 1–2 | 500–1,000 |
+| Bread | 2.5 | 1,250 |
+| Cheese | 4 | 2,000 |
+| Crisps, chocolate | 5–5.5 | 2,500–2,750 |
+| Nuts | 6 | 3,000 |
+| Oil, butter | 7–9 | 3,500–4,500 |
+
+Run through the SCM tests:
+- **Intervention test: passes only if the mix of foods stays the same.** With a stable mix, weight tracks calories and cutting weight cuts calories.
+- **Goodhart risk is high.** A weight cap rewards dense food: when hungry under a cap, the most satisfying choice per gram is the most calorie-dense one. The number is met and the purpose is defeated.
+- **It points the opposite way from the best-supported use of the same fact.** Since people eat a steady weight, the usual approach is to keep the weight and lower the density (more vegetables, fruit, soups), so fullness is preserved. Cutting weight cuts volume, which is what makes people hungry.
+- **Protein is not absorbed.** A weight target says nothing about protein, which the lean-mass target depends on.
+
+Repairs that keep it simple:
+
+1. **Calibrate by feedback, not by calories.** Weigh meals for two weeks without changing anything to find my usual grams per day.
+   Then set the cap a little below it and adjust by the trend in my weekly average body weight: not falling, lower the cap; falling too fast, raise it.
+   The kitchen scale is the control knob and the bathroom scale is the readout. No calorie figure is needed at any point.
+2. **Pair it with the "mostly unprocessed" rule.** Unprocessed meals sit in a much narrower density band, so weight becomes a far better proxy.
+3. **Handle dense foods separately.** Oils, butter, nuts, cheese, and sweets get their own small allowance, or are measured by the spoonful. Zero-calorie drinks don't count; calorie drinks are already ruled out.
+4. **A protein rule alongside:** a palm-sized portion at every meal.
+5. **A second mode if hunger is the problem:** hold the weight steady and shift the mix toward lighter foods.
+
+Assessment:
+- Works as the main control for a year, given the repairs and that I keep weighing: ~60%.
+- I keep weighing most meals for a year: ~35%. Restaurants and shared meals are the weak points; a two-week calibration also trains the eye, so the scale may only be needed at home.
+- Compared with calorie counting: probably less accurate per meal, but more likely to be kept up, and kept-up wins (~65%).
+
+Worth running as an experiment. It also suits the daily diary: "Today: about ___ g per meal".
 
 ## Before changing anything: find the pattern
 
@@ -171,4 +218,5 @@ evening snacking, drinks, restaurant and takeaway meals, portions at dinner, eat
 
 - 2026-12-03: first draft.
 - 2026-12-03: added the daily check-in and plan diary.
+- 2026-12-03: added weight of food as a candidate control, with its density flaw and repairs.
 - 2026-12-03: decided to use ChatGPT Dots as the daily check-in driver.
