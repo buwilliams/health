@@ -79,6 +79,45 @@ The two methods solve different problems and fit together:
 A two-week trial before committing: the rule as stated, morning weigh-in daily, and one line a day on hunger and whether I kept to it.
 Write a prediction first: the chance I'm still keeping to it on day 14.
 
+## Candidate: meal replacements for most meals
+
+Raised 2026-12-03 as two variants of the one-meal idea. Not decided. Product figures are from memory of the labels and need checking.
+
+| Variant | Day looks like | Before the real meal (approx.) |
+|---|---|---|
+| **A. Shakes around one meal** | Protein shake at breakfast and dinner; real meal at lunch (my reading; to confirm) | 2 × Core Power Elite: about 460 kcal, 84 g protein |
+| **B. Huel by day, real dinner** | Huel at breakfast and lunch, a protein shake in between, real dinner (my reading; to confirm) | Huel Black powder × 2 plus the shake: about 1,030 kcal, 122 g protein. With ready-to-drink Huel (about 20 g protein each): about 1,030 kcal, 82 g protein |
+
+### Assessment (Claude's; claims from memory, to be sourced)
+
+- **This keeps what made fasting attractive.** No calculation or tracking: the calories of every item are fixed and printed on it. Only one meal a day is left open.
+- **It needs less willpower than fasting.** I still eat at the usual times, so there is no long hungry stretch to hold out through (~70% that I'd find this easier to sustain than one meal a day).
+- **It is the best-evidenced of the candidates.** Trials of meal-replacement diets show more weight lost at one year than ordinary diet advice, by a modest margin, and more when combined with support (Astbury et al. 2019, Obesity Reviews; ~75%).
+- **Variant B solves the protein problem.** With Huel Black, about 120 g of protein is in before dinner, so dinner can be an ordinary meal and the day still reaches 130–160 g. That protects lean mass (test T4).
+- **Variant B gives a sensible deficit.** About 1,030 kcal by day plus a 700–900 kcal dinner is 1,700–1,900 kcal.
+  My maintenance is probably 2,600–2,900 kcal (estimated from weight, height and age; the RMR test will replace this), so that is a deficit of roughly 800–1,000 kcal a day, around 1.5–2 lb a week.
+- **Variant A is probably too thin.** Protein shakes are not complete meals: little fibre, few calories, not the full set of vitamins and minerals. Unless lunch is large, the day comes in very low, which risks hunger, poor training, and lean mass loss (~65%).
+  It does put the real meal before afternoon training, but dinner is usually the meal eaten with other people.
+
+Risks for both:
+
+- **Dinner is still uncapped.** The same weakness as one meal a day, though smaller because I arrive at dinner fed. One plate, or the weight boundary on that plate, would cap it.
+- **Liquid meals fill some people less than solid food.** Unknown for me until tried.
+- **Monotony.** Easy for weeks; the question is months.
+- **What happens after.** Weight tends to return when replacements stop, unless they are kept for one meal a day or normal eating has been relearned (~70%).
+- **Cost.** Roughly $8–12 a day for two Huel meals and a shake (to check), partly offset by groceries not bought.
+
+### Where the candidates stand
+
+| | Removes decisions | Willpower needed | Protein | Caps total intake | Evidence |
+|---|---|---|---|---|---|
+| Weight boundary | Some; weighing every meal | Moderate | Left to me | Yes | No trial of this method |
+| One meal a day + shake | Most | High at first | Hard: 90–120 g at dinner | No | Weak for one meal a day |
+| A. Shakes around one meal | Most | Moderate to high | Good | Mostly | Little |
+| B. Huel by day, real dinner | Most | Lowest | Good | Mostly | Best of the four |
+
+Current lean (Claude's): variant B, with dinner limited to one plate. The RMR result should set how many Huel servings a day.
+
 ## Ideas, ordered by the behaviour tools
 
 Following the ranking in [Behaviour system](behaviour-system.md).
@@ -395,3 +434,4 @@ evening snacking, drinks, restaurant and takeaway meals, portions at dinner, eat
 - 2026-12-03: added the rule of three as a composition guide alongside the weight boundary.
 - 2026-12-03: decided to use ChatGPT Dots as the daily check-in driver.
 - 2026-12-03: decided the order: biomarkers, then an exercise environment, then diet. Diet path reopened; added one meal a day with a lunch protein shake as a candidate, with an assessment.
+- 2026-12-03: added meal replacements (Huel and protein shakes) as a candidate in two variants, with a comparison of all candidates.
