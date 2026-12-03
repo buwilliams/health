@@ -225,6 +225,22 @@ Compared with portion-control containers:
 
 I know of no trial comparing the two directly.
 
+#### The plan in three steps
+
+1. **Baseline, two weeks.** Eat normally and weigh everything that has calories. Weigh myself each morning as well.
+2. **Cut.** Take the average grams per day (or per meal) and reduce it by about 20%. That is the boundary.
+3. **Follow it,** trimming each meal to the boundary, and adjust by the weekly body-weight average.
+
+Details that make the baseline trustworthy:
+- **Use all 14 days, weekends included.** Weekday and weekend eating usually differ.
+- **Watch for the observer effect.** People tend to eat less once they start measuring (~70%). The morning weigh-ins catch this:
+  if body weight is steady over the two weeks, the baseline is my true maintenance level; if it is already falling, the baseline is
+  already a deficit, and a further 20% cut would be steeper than intended.
+- **Why 20% is a reasonable start.** At a stable mix, 20% less food is about 20% fewer calories. For someone maintaining on around 2,500 calories
+  that is roughly 500 a day, a commonly used moderate deficit (~75%). If hunger makes it hard to keep, 10–15% kept is better than 20% abandoned.
+- **Cross-checks.** The RMR test gives an independent estimate of maintenance, and the DEXA lean-mass figure guards against the cut costing muscle.
+- **Expect to re-set it.** As weight falls, the body needs less, so the same boundary gives a shrinking deficit. The feedback loop handles that.
+
 Choices to make:
 - **Per meal or per day?** A per-meal limit needs no running total and is the simpler rule. A daily limit is more flexible but needs a tally.
 - **What crosses the scale?** Everything with calories, including snacks. Water, black coffee, and tea don't count.
