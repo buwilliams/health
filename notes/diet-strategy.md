@@ -120,6 +120,23 @@ Thoughts on choosing:
 - The dietitian route does double duty: professional advice and the check-in, possibly covered by insurance. Ask specifically how often they respond between visits.
 - These combine well: the diary is the habit, a daily automated prompt makes sure it gets written, and a human reads it weekly or daily.
 
+### Decision: ChatGPT Dots drives the daily check-in
+
+Decided 2026-12-03: I already use ChatGPT Dots, so it will prompt the daily check-in. Using a tool that is already
+part of my day is better than adding a new one.
+
+Instructions to give it:
+
+> Each day at [time], ask me two questions about my eating, one at a time.
+> 1. "How did yesterday go against your plan?" I'll answer followed / partly / no, with one sentence on what happened and why.
+> 2. "What will you eat today?" I'll list breakfast, lunch, dinner, and snacks, plus anything tricky coming up and my plan for it.
+> Keep it to those two questions. Don't lecture or give nutrition advice unless I ask. If I miss a day, ask again the next day without comment
+> and note the gap. Every Sunday, give me a short summary of the week: days followed, partly, and not; days missed; and any pattern in what went wrong.
+
+Two things to settle:
+- **Getting the record back here.** The weekly review needs the entries. Simplest: paste the Sunday summary into `private/food-diary.md`, or to Claude at the weekly review.
+- **A human reader.** An automated prompt makes sure the entry gets written; a person reading it adds the accountability. The dietitian could be sent the weekly summary.
+
 ## Is there an SCM for diet?
 
 Calorie counting is the brute-force approach: measure everything. The SCM question is whether one number I can grip would drag the rest along.
@@ -154,3 +171,4 @@ evening snacking, drinks, restaurant and takeaway meals, portions at dinner, eat
 
 - 2026-12-03: first draft.
 - 2026-12-03: added the daily check-in and plan diary.
+- 2026-12-03: decided to use ChatGPT Dots as the daily check-in driver.
