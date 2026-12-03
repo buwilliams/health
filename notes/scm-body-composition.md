@@ -216,6 +216,46 @@ How this fits the [framework](framework.md): the SCM pair fills the **Outcomes**
 [learning roadmap](learning-roadmap.md)'s upfront study with experiments judged by whether the numbers move.
 The feedback loops stay; per the essay, an SCM is a conjecture with a shelf life, so "do the numbers still pull the outcome?" becomes a standing question for the framing loop.
 
+## Two numbers or three?
+
+Could a pair do the work of all three? Each pair tested by asking what it leaves uncertified and how it can be gamed. Unchecked priors.
+
+| Pair | What it leaves out | How it fails | Enough on its own? |
+|---|---|---|---|
+| Body fat % + lean mass (kg) | Aerobic fitness | Diet and lifting with no cardio: both numbers look good, heart and lungs untrained | ~20% |
+| Body fat % + VO2 max | Muscle and strength | Weight loss that takes muscle with it improves *both* numbers (see below) | ~45% |
+| Lean mass (kg) + VO2 max | Fat, partly | Fit but still carrying abdominal fat; nothing measures where the fat sits | ~40% |
+
+### Body fat % + VO2 max, examined
+
+The strongest pair for heart health and mortality risk, and both pass the intervention test. The gap is muscle:
+
+- **Both numbers reward losing weight of any kind.** VO2 max is per kg, so it rises when weight falls.
+  Body fat % falls as long as more fat than muscle is lost. Example: 100 kg at 30% fat, lose 7 kg fat and 3 kg muscle.
+  Fat % drops to 25.6% and VO2 max per kg rises about 11%. Both metrics improved; 3 kg of muscle is gone and neither noticed.
+- This is the likely path for crash diets and for GLP-1 drugs without training, which makes it a live risk in this era, not a theoretical one.
+- **Endurance-only training** also satisfies the pair: lean, fit, and under-muscled. That is low risk in midlife but a growing one with age,
+  when muscle, strength, and bone protect against frailty and falls (~70% that strength adds predictive value beyond fitness).
+
+### Lean mass + VO2 max, examined
+
+An interesting compression: with lean mass held, the main way left to raise VO2 max per kg, beyond training, is to lose fat.
+So fat is squeezed between the two. But the squeeze is loose: training alone can raise VO2 max a long way with the belly intact,
+and abdominal fat is where the micro-scale effects are. Dropping the fat number when belly fat is the presenting problem would be perverse.
+
+### Resolution: two targets and a guard
+
+The third number costs nothing to collect: one DEXA scan reports fat % and lean mass together. So the real choice is
+about attention, not measurement. Proposal:
+
+- **Targets (actively pushed):** body fat % down, VO2 max up.
+- **Guard (watched, not pushed):** lean mass (kg) must not fall. A drop at any scan is a stop signal for the current experiment.
+
+This keeps attention on two numbers while closing the muscle-loss hole. If a later goal calls for building muscle, the guard can be promoted to a target.
+
+- Confidence that two targets plus the lean-mass guard is sufficient for physical health: ~75%.
+- What would change my mind: age. The older I am, the stronger the case for making lean mass a target, not just a guard.
+
 ## Measurement decision: regular DEXA scans
 
 Decided 2026-12-03: body fat % and lean mass (kg) will be measured by regular DEXA scans. Results go in `private/`.
@@ -255,5 +295,6 @@ If the proxies and the scans disagree, that is a surprise for the framing loop.
 - 2026-12-03: added the micro-scale effects section.
 - 2026-12-03: tested whether the pair compresses VO2 max. It doesn't; VO2 max becomes a third metric.
 - 2026-12-03: first pass through the seven steps. Verdict: adopt, with a fitness companion and fast proxies.
+- 2026-12-03: tested two-number alternatives. Proposal: body fat % and VO2 max as targets, lean mass (kg) as a guard.
 - 2026-12-03: decided on regular DEXA scans as the measurement method; added a scan protocol.
 - 2026-12-03: corrected the second metric to lean mass in kg (as intended), which removes the percentage-redundancy objection.
