@@ -43,9 +43,13 @@ The goal is achieved when all pass.
 
 **Protocol: habits**
 
-| Habit | Cue (when / where) | Frequency | Started |
-|-------|--------------------|-----------|---------|
-| | | | |
+| Habit | Cue (when / where) | Environment change (friction, commitment) | Minimum version | Frequency | Started |
+|-------|--------------------|-------------------------------------------|-----------------|-----------|---------|
+| | | | | | |
+
+**Rules** (bright lines, and what in the environment enforces them)
+
+- 
 
 **Protocol: tasks**
 

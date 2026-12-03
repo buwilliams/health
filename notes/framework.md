@@ -93,6 +93,7 @@ Rules of thumb:
 - **Outcomes, not activity.** "Exercise three times a week" is a habit. The outcome is what it's supposed to change.
 - **Leading and lagging measures.** Lagging outcomes (waist, bloodwork) move slowly. Pair each with a leading indicator (habit adherence, weekly averages) so the loop has something to read early.
 - **Interventions are forecasts.** Each one gets an entry in the [predictions log](predictions.md) before it starts.
+- **Design the environment.** Habits, rules, and tasks are carried by surroundings, not willpower. See [Behaviour system](behaviour-system.md).
 - **Use the frames.** For each goal, check both scales (micro and macro) and the context (space and time). Often the best intervention is a change to the environment, not to willpower.
 
 ## The feedback loop
@@ -146,5 +147,6 @@ A surprise is a trigger at any time: a prediction that fails badly, a new diagno
 ## Update log
 
 - 2026-12-03: first draft. Goals > Outcomes > Interventions > Habits/Tasks, with a layered feedback loop.
+- 2026-12-03: added the behaviour system: each habit records its cue, environment change, and minimum version.
 - 2026-12-03: interventions are now experiments with a baseline, protocol, and verdict; the feedback loop is split into an experiment loop (habits/tasks → interventions) and a framing loop (→ frames).
 - 2026-12-03: goals now require specific pass/fail acceptance tests; achieved goals are re-tested quarterly.

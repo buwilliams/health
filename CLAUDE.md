@@ -19,6 +19,7 @@ The project follows `notes/framework.md`: Frames → Goals → Outcomes → Inte
 
 - Every habit or task must trace up to an intervention, an outcome, and a goal. Point out any that don't.
 - Every goal needs specific pass/fail acceptance tests, written before work starts. Don't mark a goal achieved unless all of them pass.
+- Habits need a cue, an environment change, and a minimum version (see `notes/behaviour-system.md`). When a habit is missed, propose a change to the environment, not more effort.
 - Outcomes need a measure, baseline, target, and date. Interventions are experiments: each needs a hypothesis, a logged prediction, a baseline, a protocol (its habits and tasks), a fixed duration, stop criteria, and a verdict at the end.
 - Two feedback loops run from habit and task results: the experiment loop (back to the intervention) and the framing loop (back to the frames). When an experiment ends, ask whether the result was surprising and, if so, raise it for the frames.
 - The framework is expected to evolve. When a review changes a goal, the frames, or the framework itself, record the change and the reason in that file's update log.
