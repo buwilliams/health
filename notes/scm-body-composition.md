@@ -256,6 +256,31 @@ This keeps attention on two numbers while closing the muscle-loss hole. If a lat
 - Confidence that two targets plus the lean-mass guard is sufficient for physical health: ~75%.
 - What would change my mind: age. The older I am, the stronger the case for making lean mass a target, not just a guard.
 
+### What all three as targets would add
+
+The three numbers are close to independent axes, each moved by a different kind of work:
+
+| Number | Moved mainly by | Stands for |
+|---|---|---|
+| Body fat % | Energy balance (food) | Metabolic health; most of the micro-scale effects |
+| Lean mass (kg) | Resistance training and protein | Strength, blood sugar handling, bone loading, reserve against ageing |
+| VO2 max | Aerobic training | Heart and lung capacity; the strongest link to mortality risk |
+
+Promoting lean mass from guard to target adds:
+- **Reserve for later life.** Muscle declines with age from midlife on; what is built now sets the starting point for that decline (~75%).
+- **Near-complete resistance to gaming.** The only way to improve all three at once is the real thing: eating well, lifting, aerobic work, and enough recovery.
+- **Stronger certification of sleep and recovery.** Improving all three together is hard without them, so they are absorbed more fully than under any pair.
+
+What it costs:
+- Attention on three fronts.
+- Some conflict: building muscle while eating less is slow, though feasible for someone new to training with fat to lose (~75%).
+
+In practice the two options call for nearly the same habits. Holding lean mass steady during fat loss already
+requires resistance training and enough protein, and a beginner doing that will usually gain some muscle anyway.
+The difference is in what counts as success: under the guard, "muscle held" passes; under a target, it has to rise.
+
+- Sufficiency for physical health: two targets plus guard ~75%; three targets ~80%. A small gain now that grows with age.
+
 ## Measurement decision: regular DEXA scans
 
 Decided 2026-12-03: body fat % and lean mass (kg) will be measured by regular DEXA scans. Results go in `private/`.
@@ -296,5 +321,6 @@ If the proxies and the scans disagree, that is a surprise for the framing loop.
 - 2026-12-03: tested whether the pair compresses VO2 max. It doesn't; VO2 max becomes a third metric.
 - 2026-12-03: first pass through the seven steps. Verdict: adopt, with a fitness companion and fast proxies.
 - 2026-12-03: tested two-number alternatives. Proposal: body fat % and VO2 max as targets, lean mass (kg) as a guard.
+- 2026-12-03: compared three targets with two targets plus a guard.
 - 2026-12-03: decided on regular DEXA scans as the measurement method; added a scan protocol.
 - 2026-12-03: corrected the second metric to lean mass in kg (as intended), which removes the percentage-redundancy objection.
