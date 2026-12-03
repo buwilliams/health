@@ -241,6 +241,29 @@ Details that make the baseline trustworthy:
 - **Cross-checks.** The RMR test gives an independent estimate of maintenance, and the DEXA lean-mass figure guards against the cut costing muscle.
 - **Expect to re-set it.** As weight falls, the body needs less, so the same boundary gives a shrinking deficit. The feedback loop handles that.
 
+#### Composition guide: the rule of three
+
+Idea (2026-12-03): aim for equal portions of carbohydrate, protein, and vegetables, judged by size on the plate, not by weight.
+The weight boundary sets how much; the rule of three guides what.
+
+Why the two fit together:
+- **It covers what the boundary leaves open.** Protein at every meal supports the lean-mass target; vegetables at every meal bring fibre and micronutrients.
+- **It steadies the mix, which is the condition the weight boundary depends on.** If every meal is roughly a third each, weight tracks calories much more closely from meal to meal.
+- **It stays intuitive.** Judged by eye, no second measurement.
+- **By size is the right call.** Vegetables are bulky for their calories, so a third by size keeps them generous.
+
+Rough check on protein (unchecked figures): a third of a 450 g meal is about 150 g of meat, fish, eggs, or tofu, giving roughly 30–40 g of protein.
+Three such meals come to about 100–120 g a day, a solid amount for holding muscle during fat loss (~70%). The dietitian can confirm against the DEXA result.
+
+How it compares with the common "healthy plate" guides: those use half vegetables, a quarter protein, a quarter grains.
+Thirds gives more protein and carbohydrate and fewer vegetables. A reasonable starting point; if fat loss stalls, shifting toward half vegetables lowers calories without lowering the weight.
+
+Loose ends:
+- **Fat has no third.** It arrives with the protein and the cooking. Dense additions (oil, butter, cheese, nuts, dressings) still deserve a light hand.
+- **Fruit** can count toward the vegetable third.
+- **Meals that don't split neatly** (sandwiches, stews, breakfast): aim for the three to be present in roughly equal measure and don't fuss.
+- It is an aim, not a boundary. Only the weight is enforced.
+
 Choices to make:
 - **Per meal or per day?** A per-meal limit needs no running total and is the simpler rule. A daily limit is more flexible but needs a tally.
 - **What crosses the scale?** Meals and snacks. Drinks are not weighed (see below).
@@ -285,4 +308,5 @@ evening snacking, drinks, restaurant and takeaway meals, portions at dinner, eat
 - 2026-12-03: first draft.
 - 2026-12-03: added the daily check-in and plan diary.
 - 2026-12-03: added weight of food as a candidate control, with its density flaw and repairs; then the simple form: free composition, trim to a weight boundary.
+- 2026-12-03: added the rule of three as a composition guide alongside the weight boundary.
 - 2026-12-03: decided to use ChatGPT Dots as the daily check-in driver.
