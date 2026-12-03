@@ -187,7 +187,7 @@ Repairs that keep it simple:
    Then set the cap a little below it and adjust by the trend in my weekly average body weight: not falling, lower the cap; falling too fast, raise it.
    The kitchen scale is the control knob and the bathroom scale is the readout. No calorie figure is needed at any point.
 2. **Pair it with the "mostly unprocessed" rule.** Unprocessed meals sit in a much narrower density band, so weight becomes a far better proxy.
-3. **Handle dense foods separately.** Oils, butter, nuts, cheese, and sweets get their own small allowance, or are measured by the spoonful. Zero-calorie drinks don't count; calorie drinks are already ruled out.
+3. ~~Handle dense foods separately.~~ Dropped: dense foods are used normally and the boundary percentage absorbs them (see the rule of three, loose ends).
 4. **A protein rule alongside:** a palm-sized portion at every meal.
 5. **A second mode if hunger is the problem:** hold the weight steady and shift the mix toward lighter foods.
 
@@ -269,7 +269,9 @@ Are the vegetables needed? Observation: friends with excellent physiques who ski
 Position: keep vegetables as the default third, held loosely. Fruit, beans, or lentils can stand in. The blood work is the check: if markers are good without many vegetables, that is evidence for me specifically.
 
 Loose ends:
-- **Fat has no third.** It arrives with the protein and the cooking. Dense additions (oil, butter, cheese, nuts, dressings) still deserve a light hand.
+- **Fat has no third, and gets no special restriction (decided 2026-12-03).** Oil, butter, cheese, and dressings are used as I normally would.
+  The method already accounts for them: the baseline is measured with my normal cooking, so the cut is relative to it, and if results fall short the percentage is adjusted down.
+  The trade-off, accepted: a richer mix means a somewhat lower weight boundary, and so less food on the plate, for the same result.
 - **Fruit** can count toward the vegetable third.
 - **Meals that don't split neatly** (sandwiches, stews, breakfast): aim for the three to be present in roughly equal measure and don't fuss.
 - It is an aim, not a boundary. Only the weight is enforced.
