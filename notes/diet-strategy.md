@@ -250,6 +250,12 @@ Choices to make:
   2. **Calorie drinks count as food and go on the scale.** They cost a lot of grams for what they give, so the rule discourages them without banning them.
   3. **A fixed weekly allowance** outside the scale, e.g. a set number of alcoholic drinks.
 
+  **Preferred (2026-12-03): option 2, with a threshold.** Liquids are weighed too, but only those with significant calories.
+  One system, one number, no separate drinks rule.
+  - "Significant" needs a line that takes no thought: **anything other than water, black coffee, plain tea, and zero-calorie drinks goes on the scale.** A splash of milk in coffee is ignored; a latte is weighed.
+  - Drinks are mostly water, so they use up many grams for their calories (a can of soda is about 330 g). The boundary therefore charges them heavily, which pushes in the right direction.
+  - **The baseline must use the same rule,** or the 20% cut is measured against the wrong total. If drinks turn out to be a big part of the baseline grams, cutting them is the easiest way to meet the boundary.
+
   Borderline items, by one test: **if I eat it with a spoon or it is part of the dish, it goes on the scale** (soup, sauces, milk on cereal, yoghurt);
   if I drink it from a glass, the drinks rule applies (smoothies, shakes, juice, milk, lattes, alcohol).
 
