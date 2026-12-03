@@ -25,7 +25,7 @@ Results feed back through two loops. The experiment loop decides whether an inte
 - [Body composition as an SCM](notes/scm-body-composition.md): tests body fat % and lean mass (kg) as a Success Compression Metric for health; decision: all three are targets
 - [Baseline testing](notes/baseline-testing.md): what the DEXA, VO2 max, RMR, and blood tests show, and how to get clean, repeatable numbers
 - [Behaviour system](notes/behaviour-system.md): designing the environment so habits, rules, and tasks actually happen
-- [Diet strategy](notes/diet-strategy.md): making eating well close to automatic by deciding once, using rules, and reshaping the food environment
+- [Diet strategy](notes/diet-strategy.md): making eating well close to automatic; the order of work (biomarkers, exercise, then diet) and the candidate diet paths (weight boundary, one meal a day)
 - [CrossFit injury risk](notes/crossfit-injury-risk.md): what the evidence says about injury rates for beginners and older adults, and what it means for choosing a class
 - [Grading scale](notes/grading-scale.md): five grades for each health marker for a man of 42, with my aim: Good on everything, Elite on nothing
 - [Learning roadmap](notes/learning-roadmap.md): phased plan for learning the foundations of physical and mental health, from evidence literacy to body–mind integration

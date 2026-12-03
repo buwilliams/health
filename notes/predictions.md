@@ -14,6 +14,8 @@ Score with the Brier score: (probability − outcome)², where the outcome is 1 
 
 ## Open
 
+P1 and P2 are on hold (2026-12-03): the weight-boundary experiment has not started and the diet path is undecided. They become live, or are withdrawn, when a diet intervention is chosen.
+
 | ID | Date | Prediction | P | Resolves by | Resolution criteria | Related note |
 |----|------|------------|---|-------------|---------------------|--------------|
 | P1 | 2026-12-03 | I keep to the weight boundary on at least 80% of meals through week 12 of the experiment | mine: __ ; Claude: 0.40 | End of week 12 | Share of meals weighed and within the boundary, from the daily check-in record | [Reduce body fat](../goals/reduce-body-fat.md) |

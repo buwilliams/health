@@ -67,7 +67,11 @@ Milestones on the way to T2 (by DEXA): under 30%, under 25%, then 18%.
 
 ## Interventions (experiments)
 
-### I1: Weight boundary
+> **On hold (2026-12-03).** The order is now biomarkers first, then an exercise environment, then diet. The diet path is not chosen:
+> the weight boundary below is one candidate, and one meal a day with a lunch protein shake is another ([Diet strategy](../notes/diet-strategy.md)).
+> Nothing in I1 has started. Until a diet intervention runs, expect little movement on T2 and T3.
+
+### I1: Weight boundary (candidate)
 
 Reasoning and design choices are in [Diet strategy](../notes/diet-strategy.md).
 
@@ -142,4 +146,5 @@ Reasoning and design choices are in [Diet strategy](../notes/diet-strategy.md).
 - 2026-12-03: body fat target set at 15–18%; the acceptance test passes at 18% (T2, O1).
 - 2026-12-03: waist baseline recorded: 45 in (114.3 cm).
 - 2026-12-03: weight (223 lb) and home-scale body fat estimate (39%) recorded; added starting point and what the targets imply.
+- 2026-12-03: I1 put on hold as a candidate. Diet now follows biomarkers and the exercise environment, and the diet path is undecided.
 - 2026-12-03: simplified the composition aim to "protein at every meal"; other food specifics treated as noise.

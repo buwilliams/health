@@ -26,6 +26,59 @@ All claims are unchecked priors until sourced.
 - Confidence that which named diet I pick matters less than whether I can keep to it: ~85%.
 - Confidence that changing my food environment will do more than any amount of nutrition knowledge: ~80%.
 
+## Sequencing: diet comes second (decided 2026-12-03)
+
+My reasoning:
+
+- **Exercise is easy for me and can be added gradually.** A little is better than none, and it builds.
+- **Food is far more seductive and persistent.** I have to eat several times a day, so there is no stepping away from it, and a gradual change is hard to hold consistently.
+- **So the order is:** biomarkers first (know the starting point), then an exercise environment that encourages a healthy body overall, then diet once I've found a path I can keep to.
+- **The diet path is not chosen yet.** The weight boundary and one meal a day are both candidates; more thinking and research is needed.
+
+What this order costs: body fat % is mostly moved by food (~85%), so the fat-loss tests in the [goal](../goals/reduce-body-fat.md) are unlikely to move much until the diet starts.
+Lean mass and VO2 max can move in the meantime. That is accepted; a diet started and abandoned would cost more.
+
+## Candidate: one meal a day, plus a protein shake at lunch
+
+Leaning toward this (2026-12-03). Not decided.
+
+**The method:** one meal a day (dinner), with a ready-made protein shake at lunch (Core Power Elite chocolate, 42 g protein; about 230 kcal by my recollection of the label, to check). Nothing else with calories.
+
+**Why it appeals:** it removes all calculation, tracking, and complexity. There is nothing to weigh or count. The trade-off is the willpower needed to sustain the fast.
+
+### Assessment (Claude's; claims from memory, to be sourced)
+
+For it:
+
+- **It is a bright-line rule, the kind this note already ranks highly.** "I don't eat before dinner" is one decision, not dozens. Many people find not starting easier than stopping (~65% that this holds for me; unknown until tried).
+- **It may need less willpower than it seems.** Hunger comes in waves at habitual meal times and tends to settle after one to two weeks of a new schedule (~65%). The hard part is the first fortnight and social meals.
+- **The shake fixes the method's main weakness.** See lean mass below.
+
+Against it:
+
+- **Fasting has no special effect beyond eating less.** In trials, time-restricted eating loses about as much weight as the same calories spread across the day (~80%).
+  A 12-month trial found no added benefit over calorie restriction alone (Liu et al. 2022, NEJM), and a 12-week trial of 16:8 eating found little weight loss compared with control (Lowe et al. 2020, JAMA Internal Medicine).
+  Most trials test an 8-hour window; one meal a day is much less studied.
+- **Nothing limits the one meal.** A large dinner with drinks and dessert can reach a full day's calories. If weight doesn't fall, this is the likely reason (~70%).
+- **Lean mass is the risk that matters for my targets.** In the Lowe trial, a large share of the weight lost was lean mass. Holding lean mass through the cut is acceptance test T4.
+  Protein needed while losing fat and training is roughly 1.6 g per kg of body weight or more, which for me is about 130–160 g a day (to source).
+  The shake gives 42 g, so dinner would have to carry about 90–120 g: possible, but it is a lot of protein in one sitting, around 400–500 g of cooked meat or fish.
+- **Training on an empty stomach.** Climbing or a hard class late in a fasting day may suffer. Fixable by timing sessions near the shake or moving the meal.
+- **Adherence in trials is no better than for ordinary diets** (~70%), though averages hide people it suits well.
+
+### Combining the two candidates
+
+The two methods solve different problems and fit together:
+
+- One meal a day decides *when* I eat and removes most decisions.
+- The weight boundary decides *how much* and would cap the one meal. Weighing one plate a day is far less work than weighing everything.
+- A second shake is a simple way to raise protein without adding a meal.
+
+### How to find out cheaply
+
+A two-week trial before committing: the rule as stated, morning weigh-in daily, and one line a day on hunger and whether I kept to it.
+Write a prediction first: the chance I'm still keeping to it on day 14.
+
 ## Ideas, ordered by the behaviour tools
 
 Following the ranking in [Behaviour system](behaviour-system.md).
@@ -328,6 +381,7 @@ evening snacking, drinks, restaurant and takeaway meals, portions at dinner, eat
 
 ## Open questions
 
+- Which diet path: one meal a day, the weight boundary, both together, or something else? Research the evidence on one meal a day specifically, and on protein spread across one or two sittings.
 - Who else eats in my household, and who shops and cooks?
 - Which pattern is mine?
 - Run the diet SCM candidates through the seven steps.
@@ -340,3 +394,4 @@ evening snacking, drinks, restaurant and takeaway meals, portions at dinner, eat
 - 2026-12-03: added weight of food as a candidate control, with its density flaw and repairs; then the simple form: free composition, trim to a weight boundary.
 - 2026-12-03: added the rule of three as a composition guide alongside the weight boundary.
 - 2026-12-03: decided to use ChatGPT Dots as the daily check-in driver.
+- 2026-12-03: decided the order: biomarkers, then an exercise environment, then diet. Diet path reopened; added one meal a day with a lunch protein shake as a candidate, with an assessment.

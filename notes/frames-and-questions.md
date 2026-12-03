@@ -19,8 +19,32 @@ health). It stays provisional until this note is worked through.
 
 ## Primary frames
 
-Two axes. **Scale** looks inward: what is happening in the body, at which level.
-**Context (spacetime)** looks outward: where and when that body exists. Every frame has to account for both.
+Three parts. **Body and emotional well-being** are two separate axes that together make the picture of my health.
+**Scale** looks inward at the body: what is happening, at which level.
+**Context (spacetime)** looks outward: where and when I exist. Every frame has to account for all of them.
+
+### Two axes of health: the body and emotional well-being
+
+Adopted 2026-12-03.
+
+| | Body | Emotional well-being |
+|---|---|---|
+| **Treated as** | A biological machine: inputs, mechanisms, measurable outputs | Its own axis, not a part or a by-product of the machine |
+| **Measured by** | Biomarkers, body composition, fitness, function | To decide. Candidates: mood and anxiety questionnaires (PHQ-9, GAD-7), a short daily rating, sleep, how relationships are going |
+| **Changed by** | Food, training, sleep, medicine, environment | To work out; not assumed to be the same levers |
+| **Where the scale frames apply** | Micro and macro both describe the body | Not obviously; it may need its own breakdown |
+
+How the two come together:
+
+- Each gets its own goals, outcomes, and grades. A good score on one does not stand in for the other.
+- The picture of my health is the pair, read side by side: e.g. "body: Acceptable, improving; emotional well-being: Good".
+- They still affect each other (sleep, exercise and mood; mood and eating). Keeping the axes separate is a choice about how to measure and plan, not a claim that they are independent. Lens 8 below covers the links.
+- Everything written so far in this project (the three targets, the baseline tests, the first goal) is on the body axis. The emotional well-being axis is empty and has no measure yet.
+
+Questions:
+- [ ] What would I measure on the emotional well-being axis, and what is the baseline?
+- [ ] Is "emotional well-being" the whole of the second axis, or does it also hold thinking (attention, memory, clarity)? My original question was about the body as the vessel for thinking, so cognition may instead be an output of both axes.
+- [ ] Where do the two axes most affect each other in my case?
 
 ### Scale: micro and macro health
 
@@ -41,11 +65,9 @@ Two levels of the same body.
   Disease prevention then sits in both: atherosclerosis starts in cells but becomes a circulatory-system problem.
 - **The scales interact.** The interesting questions sit where they meet, and problems travel in both directions.
   Micro → macro: insulin resistance in cells → weight gain → reduced mobility. Macro → micro: inactivity → muscle loss → worse glucose handling.
-- **Where does mental health go?** It doesn't fit cleanly at either scale. Options:
-  (a) a third level, "the person": mind, behaviour, relationships (environment now sits under spacetime);
-  (b) a cross-cutting layer, since the brain is an organ (macro) built on neurons and neurochemistry (micro);
-  (c) a separate frame alongside micro and macro.
-- **Behaviour.** Neither scale says *why* the body got this way or how to change it. That may also belong to a "person" level.
+- **Where does mental health go?** Settled 2026-12-03: emotional well-being is a separate axis from the body (see above), so it is not forced into micro or macro.
+  The options considered were a third "person" level, a cross-cutting layer, or a separate frame; the separate axis is closest to the last.
+- **Behaviour.** Neither scale says *why* the body got this way or how to change it. Still open. For now it is handled by the space frame ([behaviour system](behaviour-system.md)).
 
 ### Context: spacetime
 
@@ -181,7 +203,7 @@ Not yet ranked. The aim is to find the one or two that the rest serve.
 
 ## Process
 
-1. Settle the micro / macro split, including where mental health and behaviour belong.
+1. Settle the micro / macro split (emotional well-being is now its own axis; where behaviour belongs is still open).
 2. Fill in my own context: environment, age, and how this era shows up in my days.
 3. Add or cut lenses. These ten are a starting set, not a canon.
 4. For each frame, write a first-pass answer to its questions and a confidence level.
@@ -193,3 +215,4 @@ Not yet ranked. The aim is to find the one or two that the rest serve.
 - 2026-12-03: first draft of candidate frames.
 - 2026-12-03: adopted micro / macro (scale) as the primary frames; the original ten became cross-cutting lenses. Added belly fat as a worked example spanning both scales.
 - 2026-12-03: added spacetime as the second primary axis: space = environment, time = age and era.
+- 2026-12-03: added the body (a biological machine) and emotional well-being as two separate axes that together make the picture. This settles where mental health goes; behaviour and cognition are still open.
