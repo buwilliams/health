@@ -19,13 +19,13 @@ Body fat % is one of my three target metrics ([SCM analysis](../notes/scm-body-c
 ## Acceptance tests
 
 Pass/fail checks that define "achieved". The goal is achieved when all pass.
-T2's threshold is set: 18%, the top of my acceptable range of 15–18% (decided 2026-12-03). T3's threshold must be set **before** the cut begins.
+T2's threshold is set: 18%, the top of my acceptable range of 15–18% (decided 2026-12-03). T3's threshold is proposed at half my height; confirm it **before** the cut begins.
 
 | ID | Test (what, how, under what conditions) | Last run | Result |
 |----|------------------------------------------|----------|--------|
 | T1 | I tie both shoes while seated, without holding my breath or shifting to the side. | | not yet run |
 | T2 | Body fat % on DEXA (same machine, same conditions) is at or below 18%. (15% is the stretch target.) | | not yet run |
-| T3 | Waist, measured at the navel on waking, is at or below ____ cm (half my height is the commonly used line). | | threshold to set |
+| T3 | Waist, measured at the navel on waking, is at or below 87.5 cm (34.5 in), half my height. | | not yet run |
 | T4 | Lean mass (kg) on that same DEXA is no lower than at baseline. | | not yet run |
 | T5 | T2 and T3 still pass on a re-test 3 months after first passing. | | not yet run |
 
@@ -94,7 +94,7 @@ Reasoning and design choices are in [Diet strategy](../notes/diet-strategy.md).
 - [ ] Give ChatGPT Dots the check-in instructions (in the diet strategy note).
 - [ ] Decide: boundary per meal or per day.
 - [ ] Have the baseline DEXA during or before the baseline fortnight, so it reflects my starting point.
-- [ ] Set the threshold for T3, and milestones on the way to 18% once the baseline DEXA is in.
+- [ ] Confirm the T3 threshold, and set milestones on the way to 18% once the baseline DEXA is in.
 - [ ] Fill in my own probabilities for P1 and P2 before the cut begins.
 - [ ] Run the 14-day baseline; compute the averages; set the boundary.
 - [ ] Book the 12-week DEXA on the same machine.

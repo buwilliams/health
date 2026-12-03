@@ -40,4 +40,4 @@ Results feed back through two loops. The experiment loop decides whether an inte
 
 <!-- - [Author Year: Title](sources/file.md) -->
 
-_No sources yet._
+- [Kaminsky 2015: FRIEND registry VO2 max reference standards](sources/kaminsky-2015-friend-vo2max.md)

@@ -328,9 +328,41 @@ Method:
 2. **After the baseline DEXA:** compute FFMI and the limb index, see where they sit, and set a 12-month target in kg.
 3. **Strength as the working target between scans:** set specific lifts with the coach.
 
-### What is needed to set the numbers
+### My numbers: male, 42, 5 ft 9 in (175.3 cm)
 
-Age, sex, and height, plus the baseline DEXA and VO2 max results.
+**VO2 max bands** for men aged 40–49, from the FRIEND registry of treadmill tests ([Kaminsky et al. 2015](../sources/kaminsky-2015-friend-vo2max.md)):
+
+| Level | Percentile | VO2 max (ml/kg/min) |
+|---|---|---|
+| Floor | Above the 25th | over 31.9 |
+| Solid | 50th or above | 37.8 or more |
+| Ambitious | 75th or above | 45.0 or more |
+| Exceptional | 90th or above | 52.1 or more |
+
+The median for men a decade younger is 42.4, and a decade older 32.6: fitness at this age typically falls about 10–15% per decade without training.
+These are treadmill figures; a bike test usually reads lower, so the test type matters when comparing.
+
+Proposed targets, to confirm once the baseline is in: reach the next band up within 6 months; long-term, 45 or more.
+
+**Lean mass reference points** at my height (height squared = 3.07 m²). Figures are unchecked rules of thumb, except the arithmetic.
+
+| Fat-free mass index | Rough meaning for men | Fat-free mass | Body weight at 18% fat | Body weight at 15% fat |
+|---|---|---|---|---|
+| 19 | Typical untrained | 58.4 kg | 71 kg (157 lb) | 69 kg (151 lb) |
+| 20 | Some training | 61.4 kg | 75 kg (165 lb) | 72 kg (159 lb) |
+| 21 | Trained | 64.5 kg | 79 kg (173 lb) | 76 kg (167 lb) |
+| 22 | Well trained | 67.6 kg | 82 kg (182 lb) | 80 kg (175 lb) |
+
+- The last two columns show what the body-fat target implies for scale weight. The goal weight can't be known until the DEXA gives my fat-free mass.
+- People carrying extra weight usually carry extra muscle too, so my baseline index may already be 20 or above. Some of that lean mass is normally lost with the fat; the aim is to keep as much as possible.
+- Low-muscle line for men: limb lean mass index of 7.0, which at my height is 21.5 kg of lean mass in arms and legs combined. The aim is to be well above it.
+- DEXA reports "lean mass" without bone; fat-free mass is lean mass plus bone mineral (roughly 3 kg). Use the same definition each time.
+
+Proposed targets, to confirm once the baseline is in: hold fat-free mass through the cut; then a 12-month target of baseline plus 1–2 kg, or an index of 21 if I start below it.
+
+**Waist:** half my height is 87.6 cm (34.5 in).
+
+Still needed: the baseline DEXA and VO2 max results.
 
 ## Measurement decision: regular DEXA scans
 
@@ -372,6 +404,7 @@ If the proxies and the scans disagree, that is a surprise for the framing loop.
 - 2026-12-03: tested whether the pair compresses VO2 max. It doesn't; VO2 max becomes a third metric.
 - 2026-12-03: first pass through the seven steps. Verdict: adopt, with a fitness companion and fast proxies.
 - 2026-12-03: tested two-number alternatives. Proposal: body fat % and VO2 max as targets, lean mass (kg) as a guard.
+- 2026-12-03: added VO2 max bands and lean mass reference points for my age, sex, and height.
 - 2026-12-03: body fat target set at 15–18%; added the method for choosing VO2 max and lean mass targets.
 - 2026-12-03: decided to adopt all three as targets. Baseline plan in [baseline testing](baseline-testing.md).
 - 2026-12-03: compared three targets with two targets plus a guard.
