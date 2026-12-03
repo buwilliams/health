@@ -84,8 +84,6 @@ Claims below are unchecked priors.
 
 ### The class
 
-> **Correction (2026-12-03):** this note was written on the assumption that I am a beginner. That was wrong: I am not new to training. The beginner-specific points need revising once my training history is recorded in [records/profile.md](../records/profile.md).
-
 What it has to do for the three targets:
 
 | Target | Needs | So the class should |
@@ -95,18 +93,21 @@ What it has to do for the three targets:
 | Body fat % | Mostly food | Not be expected to do this job; exercise alone is a weak fat-loss tool (~75%) |
 
 What to look for:
-- **Strength is the priority.** It is the hardest of the three to do well alone, and form coaching matters most for a beginner. Aerobic work (walking, cycling) is easier to add on my own.
-- **Coaching that scales to a beginner.** Small groups or a beginner on-ramp, where someone watches and adjusts. Avoid classes that push everyone to the same intensity.
+- **Fill what climbing doesn't cover.** I have an extensive training background and climb regularly, so I already have an active environment and a habit of showing up.
+  Climbing builds pulling strength, grip, and core. It does little for hard aerobic conditioning (the VO2 max target) or for heavy leg and pushing strength.
+  The class should add those, not duplicate climbing.
+- **Programming over hand-holding.** I don't need a beginner course. What a class adds is structure, progression, and a fixed appointment.
+- **Scaled to my current weight, not my past ability.** At 223 lb, high-impact work (lots of jumping and running) loads the joints more than it once did. Rowing, cycling, and sled work give the same conditioning with less impact.
 - **Booked slots.** Fixed times, sign-up in advance, ideally a fee for late cancellation. That is what turns a class into a commitment.
 - **Close and convenient.** Distance and awkward timing predict dropping out (~75%). A good class nearby beats a great one across town.
 - **People I'd like to see.** Belonging is what keeps attendance going after the novelty fades.
 
-Candidates to trial: small-group strength training, a coached barbell or strength class, a mixed strength-and-conditioning gym with a beginner programme,
-or a personal trainer twice a week for the first two or three months before moving to a group.
+Candidates to trial: a conditioning-focused class with heart-rate tracking, a mixed strength-and-conditioning gym, a coached barbell class,
+or open-gym membership at a strength gym if a class isn't needed for the lifting.
 
 Treat the choice as an experiment: try two or three places for a week or two each, and predict in advance which I'll still be attending in three months.
 
-Starting point for the week (to adjust with the coach): 2–3 strength sessions, plus walking or other easy aerobic work on most other days.
+Starting point for the week: keep climbing as it is; add 2 conditioning sessions and 1–2 strength sessions aimed at legs and pushing.
 
 ### The nutrition professional
 
@@ -153,3 +154,4 @@ A one-off task: walk through each layer of my environment and list what currentl
 
 - 2026-12-03: first draft.
 - 2026-12-03: added the class and dietitian as the first two supports, with selection criteria.
+- 2026-12-03: corrected a wrong assumption that I was a beginner; class criteria rewritten around an extensive training background and regular climbing.

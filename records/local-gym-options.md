@@ -5,7 +5,19 @@ Distances are rough estimates. Confirm by phone before visiting: several places 
 
 Selection criteria are in `notes/behaviour-system.md`; the injury evidence is in `notes/crossfit-injury-risk.md`.
 
-## Shortlist
+## Re-ranking for my actual background (2026-12-03)
+
+The shortlist below was researched for a beginner, which was wrong. I have an extensive training background and climb regularly.
+What I need from a class is conditioning for VO2 max, leg and pushing strength, and a fixed appointment. Beginner courses don't matter.
+
+1. **Orangetheory Smyrna:** strongest for the VO2 max target (heart-rate-tracked intervals, rower option for low impact), in 30080, 7-day schedule, $89–$189/mo, first class free.
+2. **CrossFit South Cobb** or **CrossFit Resurgens ($175/mo):** strength and conditioning in one class. Reasonable with my experience; choose low-impact scaling at my current weight.
+3. **Georgia Strength Compound ($50/mo):** open barbell gym for self-directed leg and pushing strength. No class, so no appointment effect.
+4. **Truth Fitness** and **Alloy:** coached small groups. Less needed now; worth it only if I want individual programming.
+
+A likely combination: climbing as now, Orangetheory twice a week for conditioning, and one or two barbell sessions.
+
+## Shortlist (original, written for a beginner)
 
 | # | Place | What it is | Price | Why / catch |
 |---|---|---|---|---|

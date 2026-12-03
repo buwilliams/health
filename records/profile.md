@@ -6,7 +6,7 @@
 | Sex | Male |
 | Height | 5 ft 9 in (175.3 cm) |
 | Area | Smyrna, GA (30080) |
-| Training background | Not new to training. Details to add: what kind, how long, how recently, any injuries |
+| Training background | Extensive. Fairly fit; climbs regularly at present. Details to add: other training done, and any injuries |
 
 Derived reference figures:
 - Height squared: 3.07 m² (used for the height-adjusted lean mass measures).

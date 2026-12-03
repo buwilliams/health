@@ -105,7 +105,7 @@ Repeatability:
 - Use locations I can return to. Same DEXA machine and same VO2 max protocol (treadmill or bike) each time.
 - Record the conditions with each result: time of day, fasting hours, sleep the night before.
 
-VO2 max is a test to exhaustion. For someone untrained, it's worth a doctor's clearance first if there are any heart symptoms, risk factors, or family history.
+VO2 max is a test to exhaustion. I train regularly, so the effort itself is familiar; a doctor's clearance is still worth having if there are any heart symptoms, known conditions, or family history.
 
 ## Forecast before the results arrive
 

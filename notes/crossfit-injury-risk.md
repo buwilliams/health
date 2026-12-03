@@ -1,14 +1,12 @@
 ---
-title: CrossFit injury risk for a cautious beginner
+title: CrossFit injury risk
 created: 2026-12-03
 updated: 2026-12-03
 tags: [training, injury, class-choice]
 status: in-progress
 ---
 
-# CrossFit injury risk for a cautious beginner
-
-> **Correction (2026-12-03):** this note was written on the assumption that I am a beginner. That was wrong: I am not new to training. The beginner-specific points need revising once my training history is recorded in [records/profile.md](../records/profile.md).
+# CrossFit injury risk
 
 ## Question
 
@@ -102,14 +100,25 @@ Lower-risk choices, with the evidence behind each:
 | Avoiding high-repetition Olympic lifts under fatigue or time pressure | Expert opinion |
 | Ignoring the leaderboard; scaling by default | Expert opinion |
 
-A CrossFit gym is acceptable only if it clearly does these things. A small-group strength studio or a trainer delivers them by design, which makes it the safer default for a cautious beginner.
+### Applied to me
+
+I have an extensive training background, I'm fairly fit, and I climb regularly. This note was first written assuming I was a beginner, which was wrong. Revised reading:
+
+- **The beginner risk window applies only in part.** The studies define "new" as new to CrossFit. General training experience should lower the risk, but the first months of an unfamiliar format still carry some extra (~60%).
+- **My age is inside the studied range.** Most samples are aged 25–40, with some into the 40s, and no clear age effect was found. Age is less of a concern than I feared.
+- **Body weight is the factor the studies don't cover.** At 223 lb, high-repetition jumping and running put more load on knees and ankles. That argues for choosing low-impact conditioning, whatever the gym.
+- **Climbing already loads my shoulders and fingers.** The shoulder is the most commonly injured site in CrossFit, so total shoulder work across both activities is the thing to watch.
+- **Previous injury remains the strongest known risk factor,** at 2–4 times the risk. Not yet recorded for me.
+
+Conclusion: CrossFit is a reasonable option for me, not one to rule out. The choice between it and other classes should rest on programming, schedule, and how well the conditioning suits my current weight.
 
 ## Open questions
 
-- [ ] My age and any previous injuries (keep in `records/`): both change the answer.
+- [ ] Any previous injuries (to add to `records/profile.md`): the strongest known risk factor.
 - [ ] Read the full texts of the key studies; figures here are from abstracts.
 - [ ] Is there evidence on injury rates in small-group personal training?
 
 ## Update log
 
 - 2026-12-03: first version from a literature search.
+- 2026-12-03: corrected the beginner assumption; added a section applying the evidence to my actual background.

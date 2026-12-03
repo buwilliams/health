@@ -260,8 +260,6 @@ This keeps attention on two numbers while closing the muscle-loss hole. If a lat
 
 ### What all three as targets would add
 
-> **Correction (2026-12-03):** parts of this note were written on the assumption that I am a beginner. That was wrong: I am not new to training. The beginner-specific points need revising once my training history is recorded in [records/profile.md](../records/profile.md).
-
 The three numbers are close to independent axes, each moved by a different kind of work:
 
 | Number | Moved mainly by | Stands for |
@@ -277,10 +275,10 @@ Promoting lean mass from guard to target adds:
 
 What it costs:
 - Attention on three fronts.
-- Some conflict: building muscle while eating less is slow, though feasible for someone new to training with fat to lose (~75%).
+- Some conflict: building muscle while eating less is slow, and harder for someone already trained than for a beginner (~70%).
 
 In practice the two options call for nearly the same habits. Holding lean mass steady during fat loss already
-requires resistance training and enough protein, and a beginner doing that will usually gain some muscle anyway.
+requires resistance training and enough protein. With my training background, holding muscle through the cut is the realistic expectation; gains come more easily afterwards.
 The difference is in what counts as success: under the guard, "muscle held" passes; under a target, it has to rise.
 
 - Sufficiency for physical health: two targets plus guard ~75%; three targets ~80%. A small gain now that grows with age.
@@ -322,8 +320,8 @@ Raw kilograms depend on height, so the comparison is made with height-adjusted m
 - **Limb lean mass index:** lean mass in arms and legs ÷ height squared. This is the measure used to define age-related muscle loss;
   the usual low-muscle cut-offs are about 7.0 for men and 5.5 for women (~75%). A sensible aim is to sit well clear of that line, at or above the median for my age.
 
-What is realistic: while losing fat, holding lean mass is already a good result. A beginner who trains with weights and eats enough protein
-can often add a kilogram or two in the first year even in a deficit (~65%); faster gain comes later, when not cutting.
+What is realistic: while losing fat, holding lean mass is already a good result. I am already trained, so I shouldn't count on gaining muscle
+during the cut the way a beginner might (~65%); gain comes later, when not cutting.
 
 Method:
 1. **First 12 weeks:** target is lean mass no lower than baseline (already acceptance test T4 in the body-fat goal).
@@ -346,6 +344,9 @@ These are treadmill figures; a bike test usually reads lower, so the test type m
 
 Proposed targets, to confirm once the baseline is in: reach the next band up within 6 months; long-term, 45 or more.
 
+Because I'm already active, training alone may raise the figure less than it would for an untrained person. Fat loss will do much of the work:
+going from 223 lb to 166 lb raises VO2 max per kg by about 34% with no change in the heart and lungs. A baseline of 32 would become about 43.
+
 **Lean mass reference points** at my height (height squared = 3.07 m²). Figures are unchecked rules of thumb, except the arithmetic.
 
 | Fat-free mass index | Rough meaning for men | Fat-free mass | Body weight at 18% fat | Body weight at 15% fat |
@@ -360,7 +361,7 @@ Proposed targets, to confirm once the baseline is in: reach the next band up wit
 - Low-muscle line for men: limb lean mass index of 7.0, which at my height is 21.5 kg of lean mass in arms and legs combined. The aim is to be well above it.
 - DEXA reports "lean mass" without bone; fat-free mass is lean mass plus bone mineral (roughly 3 kg). Use the same definition each time.
 
-Proposed targets, to confirm once the baseline is in: hold fat-free mass through the cut; then a 12-month target of baseline plus 1–2 kg, or an index of 21 if I start below it.
+Proposed targets, to confirm once the baseline is in: hold fat-free mass through the cut (losing no more than about 10% of the weight lost as lean mass); set a gain target only after the cut.
 
 **Waist:** half my height is 87.6 cm (34.5 in).
 
@@ -406,6 +407,7 @@ If the proxies and the scans disagree, that is a surprise for the framing loop.
 - 2026-12-03: tested whether the pair compresses VO2 max. It doesn't; VO2 max becomes a third metric.
 - 2026-12-03: first pass through the seven steps. Verdict: adopt, with a fitness companion and fast proxies.
 - 2026-12-03: tested two-number alternatives. Proposal: body fat % and VO2 max as targets, lean mass (kg) as a guard.
+- 2026-12-03: corrected the beginner assumption in the muscle and VO2 max expectations.
 - 2026-12-03: added VO2 max bands and lean mass reference points for my age, sex, and height.
 - 2026-12-03: body fat target set at 15–18%; added the method for choosing VO2 max and lean mass targets.
 - 2026-12-03: decided to adopt all three as targets. Baseline plan in [baseline testing](baseline-testing.md).
