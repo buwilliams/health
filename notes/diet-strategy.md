@@ -81,12 +81,12 @@ Write a prediction first: the chance I'm still keeping to it on day 14.
 
 ## Candidate: meal replacements for most meals
 
-Raised 2026-12-03 as two variants of the one-meal idea. Not decided. Product figures are from memory of the labels and need checking.
+Raised 2026-12-03 as two variants of the one-meal idea. Variant B is the one I meant (confirmed 2026-12-03); variant A is kept for comparison. Not yet decided as the diet. Product figures are from memory of the labels and need checking.
 
 | Variant | Day looks like | Before the real meal (approx.) |
 |---|---|---|
-| **A. Shakes around one meal** | Protein shake at breakfast and dinner; real meal at lunch (my reading; to confirm) | 2 × Core Power Elite: about 460 kcal, 84 g protein |
-| **B. Huel by day, real dinner** | Huel at breakfast and lunch, a protein shake in between, real dinner (my reading; to confirm) | Huel Black powder × 2 plus the shake: about 1,030 kcal, 122 g protein. With ready-to-drink Huel (about 20 g protein each): about 1,030 kcal, 82 g protein |
+| **A. Shakes around one meal** | Protein shake at breakfast and dinner; real meal at lunch (Claude's reading; not what I meant) | 2 × Core Power Elite: about 460 kcal, 84 g protein |
+| **B. Huel by day, real dinner** | Huel at breakfast and lunch, a protein shake in between, real dinner (confirmed) | Huel Black powder × 2 plus the shake: about 1,030 kcal, 122 g protein. With ready-to-drink Huel (about 20 g protein each): about 1,030 kcal, 82 g protein |
 
 ### Assessment (Claude's; claims from memory, to be sourced)
 
