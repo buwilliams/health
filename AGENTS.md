@@ -10,8 +10,9 @@ A personal knowledge base of health research, written in Markdown. There is no c
 - `goals/`: one file per goal, holding its outcomes, interventions, habits, and tasks.
 - `reviews/`: dated review notes for the feedback loop (e.g. `2026-12-10-weekly.md`).
 - `private/`: personal measurements, bloodwork, and medical results. Git-ignored; never commit or publish its contents.
+  - `private/biomarkers.md`: the log of all measurements, one row each: datetime, type, result, notes. Format and type names are in `templates/biomarkers.md`. When the user reports a measurement, append a row there, using an existing type name.
 - `assets/`: images. `assets/framework.svg` is the workflow diagram shown in the README; update it when the framework's levels or loops change.
-- `templates/`: starting points for notes, sources, goals, and reviews.
+- `templates/`: starting points for notes, sources, goals, reviews, and the biomarker log.
 
 ## Framework
 
