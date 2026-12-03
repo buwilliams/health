@@ -258,6 +258,16 @@ Three such meals come to about 100–120 g a day, a solid amount for holding mus
 How it compares with the common "healthy plate" guides: those use half vegetables, a quarter protein, a quarter grains.
 Thirds gives more protein and carbohydrate and fewer vegetables. A reasonable starting point; if fat loss stalls, shifting toward half vegetables lowers calories without lowering the weight.
 
+Are the vegetables needed? Observation: friends with excellent physiques who skip vegetables altogether. (Unchecked priors.)
+- **For body composition, no.** Fat and muscle respond to total intake, protein, and training. Vegetables are not required for any of the three target metrics (~90%).
+- **The observation is a macro-scale one.** A physique shows fat and muscle. It doesn't show cholesterol, blood pressure, gut health, or risk decades out, which is where vegetables are claimed to matter.
+- **That claimed benefit is real but modest and less certain than usually presented.** Most of it rests on observational studies, where vegetable eaters differ in many other ways.
+  Fibre has the firmer support, including trials on cholesterol and blood sugar (~75%). Causal benefit of vegetables themselves for long-term disease risk: ~60%, and moderate in size.
+- **Fit friends are a selected sample:** often young, active, and genetically fortunate. They show what is possible, not what is typical.
+- **Within this method, vegetables do a practical job:** they fill the plate and the stomach for few calories, which makes a weight boundary easier to live with.
+
+Position: keep vegetables as the default third, held loosely. Fruit, beans, or lentils can stand in. The blood work is the check: if markers are good without many vegetables, that is evidence for me specifically.
+
 Loose ends:
 - **Fat has no third.** It arrives with the protein and the cooking. Dense additions (oil, butter, cheese, nuts, dressings) still deserve a light hand.
 - **Fruit** can count toward the vegetable third.
