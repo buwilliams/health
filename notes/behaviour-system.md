@@ -84,6 +84,8 @@ Claims below are unchecked priors.
 
 ### The class
 
+> **Correction (2026-12-03):** this note was written on the assumption that I am a beginner. That was wrong: I am not new to training. The beginner-specific points need revising once my training history is recorded in [records/profile.md](../records/profile.md).
+
 What it has to do for the three targets:
 
 | Target | Needs | So the class should |

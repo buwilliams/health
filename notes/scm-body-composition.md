@@ -260,6 +260,8 @@ This keeps attention on two numbers while closing the muscle-loss hole. If a lat
 
 ### What all three as targets would add
 
+> **Correction (2026-12-03):** parts of this note were written on the assumption that I am a beginner. That was wrong: I am not new to training. The beginner-specific points need revising once my training history is recorded in [records/profile.md](../records/profile.md).
+
 The three numbers are close to independent axes, each moved by a different kind of work:
 
 | Number | Moved mainly by | Stands for |

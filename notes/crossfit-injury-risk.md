@@ -8,6 +8,8 @@ status: in-progress
 
 # CrossFit injury risk for a cautious beginner
 
+> **Correction (2026-12-03):** this note was written on the assumption that I am a beginner. That was wrong: I am not new to training. The beginner-specific points need revising once my training history is recorded in [records/profile.md](../records/profile.md).
+
 ## Question
 
 Is CrossFit prone to causing injuries because it pushes people so hard, and does that rule it out for me given my age?
