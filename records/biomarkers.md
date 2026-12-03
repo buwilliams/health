@@ -18,7 +18,7 @@ Add new ones here before first use.
 
 | Group | Types |
 |---|---|
-| Daily / weekly | `weight`, `waist`, `resting-hr`, `blood-pressure`, `sleep-hours` |
+| Daily / weekly | `weight`, `food-weight` (grams of food and weighed drinks for the day), `waist`, `resting-hr`, `blood-pressure`, `sleep-hours` |
 | Targets (DEXA, VO2 max test) | `body-fat-pct`, `lean-mass`, `vo2max` |
 | DEXA extras | `fat-mass`, `visceral-fat`, `bone-density` |
 | Metabolism | `rmr` |

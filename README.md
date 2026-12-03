@@ -34,7 +34,7 @@ Results feed back through two loops. The experiment loop decides whether an inte
 
 <!-- - [Goal](goals/file.md): one-line summary -->
 
-_No goals yet. Frames come first._
+- [Reduce body fat](goals/reduce-body-fat.md): proposed. First experiment: the weight boundary (eat normal food, trim every meal to 20% below my usual weight of food)
 
 ## Sources
 
