@@ -17,6 +17,8 @@ Method: the seven steps from [The Metrics That Contain Their Causes](https://bud
 
 ## Summary
 
+**Decision (2026-12-03): all three numbers are targets: body fat %, lean mass (kg), and VO2 max.**
+
 A strong candidate for the **physical** side, with two additions needed. Factual claims below are unchecked priors until sourced.
 
 - Confidence that the pair is the best available compression of physical health for my situation: ~70%.
@@ -321,6 +323,7 @@ If the proxies and the scans disagree, that is a surprise for the framing loop.
 - 2026-12-03: tested whether the pair compresses VO2 max. It doesn't; VO2 max becomes a third metric.
 - 2026-12-03: first pass through the seven steps. Verdict: adopt, with a fitness companion and fast proxies.
 - 2026-12-03: tested two-number alternatives. Proposal: body fat % and VO2 max as targets, lean mass (kg) as a guard.
+- 2026-12-03: decided to adopt all three as targets. Baseline plan in [baseline testing](baseline-testing.md).
 - 2026-12-03: compared three targets with two targets plus a guard.
 - 2026-12-03: decided on regular DEXA scans as the measurement method; added a scan protocol.
 - 2026-12-03: corrected the second metric to lean mass in kg (as intended), which removes the percentage-redundancy objection.
