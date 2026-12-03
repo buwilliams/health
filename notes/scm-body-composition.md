@@ -285,7 +285,7 @@ The difference is in what counts as success: under the guard, "muscle held" pass
 
 ## Measurement decision: regular DEXA scans
 
-Decided 2026-12-03: body fat % and lean mass (kg) will be measured by regular DEXA scans. Results go in `private/`.
+Decided 2026-12-03: body fat % and lean mass (kg) will be measured by regular DEXA scans. Results go in `records/`.
 
 Why it suits the SCM: DEXA gives both numbers from one scan, and is hard to fool compared with a home scale.
 Most body-composition scans also report three useful extras (to confirm with the provider):
@@ -309,7 +309,7 @@ If the proxies and the scans disagree, that is a surprise for the framing loop.
 - [ ] Source the unchecked claims above (liposuction, fitness vs fatness, GLP-1 and lean mass, impedance scale error, strength vs muscle size).
 - [ ] Find a DEXA provider and book the baseline scan; confirm it reports visceral fat, regional lean mass, and bone density.
 - [ ] Source the DEXA protocol details (precision, smallest detectable change, radiation dose).
-- [ ] What are my baseline numbers? (keep in `private/`)
+- [ ] What are my baseline numbers? (keep in `records/`)
 - [ ] What target ranges make sense for my age and sex?
 - [ ] Source the VO2 max claims (mortality link, effect of resistance training, accuracy of watch estimates).
 - [ ] Which VO2 max measure will I use: lab test, field test, or watch estimate?

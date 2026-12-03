@@ -93,7 +93,7 @@ Why this should work (unchecked priors):
 
 ### Diary format
 
-Kept in `private/food-diary.md`. One entry a day, written at the same time and place each day:
+Kept in `records/food-diary.md`. One entry a day, written at the same time and place each day:
 
 ```
 2026-12-04
@@ -134,7 +134,7 @@ Instructions to give it:
 > and note the gap. Every Sunday, give me a short summary of the week: days followed, partly, and not; days missed; and any pattern in what went wrong.
 
 Two things to settle:
-- **Getting the record back here.** The weekly review needs the entries. Simplest: paste the Sunday summary into `private/food-diary.md`, or to Claude at the weekly review.
+- **Getting the record back here.** The weekly review needs the entries. Simplest: paste the Sunday summary into `records/food-diary.md`, or to Claude at the weekly review.
 - **A human reader.** An automated prompt makes sure the entry gets written; a person reading it adds the accountability. The dietitian could be sent the weekly summary.
 
 ## Is there an SCM for diet?

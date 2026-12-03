@@ -15,7 +15,7 @@ What will the baseline tests tell me, and how do I get clean, repeatable numbers
 ## Summary
 
 Planned order through Fitnescity: DEXA scan, RMR test, VO2 max test, and blood work
-(Elite Health Profile panel plus a Comprehensive Metabolic Panel). Results go in `private/`.
+(Elite Health Profile panel plus a Comprehensive Metabolic Panel). Results go in `records/`.
 
 This covers all three target metrics from [the SCM analysis](scm-body-composition.md) and most of the floor checks.
 
@@ -110,7 +110,7 @@ VO2 max is a test to exhaustion. For someone untrained, it's worth a doctor's cl
 ## Forecast before the results arrive
 
 Before opening any result, write predictions for the main numbers (body fat %, lean mass, VO2 max, HbA1c, ApoB, RMR) with ranges.
-Scoring them shows how well I know my own body, and where my model is off. Keep these in `private/`, written before the results are opened.
+Scoring them shows how well I know my own body, and where my model is off. Keep these in `records/`, written before the results are opened.
 
 ## Retest rhythm (starting guess)
 

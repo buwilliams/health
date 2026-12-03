@@ -104,7 +104,7 @@ A CrossFit gym is acceptable only if it clearly does these things. A small-group
 
 ## Open questions
 
-- [ ] My age and any previous injuries (keep in `private/`): both change the answer.
+- [ ] My age and any previous injuries (keep in `records/`): both change the answer.
 - [ ] Read the full texts of the key studies; figures here are from abstracts.
 - [ ] Is there evidence on injury rates in small-group personal training?
 
