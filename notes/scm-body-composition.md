@@ -285,13 +285,15 @@ The difference is in what counts as success: under the guard, "muscle held" pass
 
 ## Setting the targets
 
-### Body fat: 15% (decided 2026-12-03)
+### Body fat: 15–18% (decided 2026-12-03)
+
+Anywhere in 15–18% is acceptable. The acceptance test passes at 18%; 15% is the stretch.
 
 Things to know about the number (unchecked priors):
 - **Its meaning depends on sex.** For a man, 15% is lean and athletic-looking. For a woman it is very lean, at the level of competitive athletes, and hard to hold.
 - **DEXA tends to read higher than other methods** (calipers, home scales, visual charts), often by several points (~75%).
-  A body that "looks 15%" by popular reference photos may scan nearer 18–20%. So 15% on DEXA is a more demanding target than it sounds. Decide whether the goal is the DEXA number or the look.
-- **The target fixes my goal weight once lean mass is known:** goal weight = fat-free mass ÷ 0.85. With 70 kg of fat-free mass, 15% body fat means about 82 kg.
+  A body that "looks 15%" by popular reference photos may scan nearer 18–20%. So 15% on DEXA is a more demanding target than it sounds; the 15–18% range allows for that.
+- **The target fixes my goal weight once lean mass is known:** goal weight = fat-free mass ÷ 0.85. With 70 kg of fat-free mass, 15% body fat means about 82 kg, and 18% about 85 kg.
 - **It is a long road from a high start:** at roughly 0.5 kg of fat a week, going from 30% to 15% takes on the order of 9–18 months. Milestones (e.g. 25%, 20%) keep the experiment loop fed.
 
 ### VO2 max: how to choose
@@ -370,7 +372,7 @@ If the proxies and the scans disagree, that is a surprise for the framing loop.
 - 2026-12-03: tested whether the pair compresses VO2 max. It doesn't; VO2 max becomes a third metric.
 - 2026-12-03: first pass through the seven steps. Verdict: adopt, with a fitness companion and fast proxies.
 - 2026-12-03: tested two-number alternatives. Proposal: body fat % and VO2 max as targets, lean mass (kg) as a guard.
-- 2026-12-03: body fat target set at 15%; added the method for choosing VO2 max and lean mass targets.
+- 2026-12-03: body fat target set at 15–18%; added the method for choosing VO2 max and lean mass targets.
 - 2026-12-03: decided to adopt all three as targets. Baseline plan in [baseline testing](baseline-testing.md).
 - 2026-12-03: compared three targets with two targets plus a guard.
 - 2026-12-03: decided on regular DEXA scans as the measurement method; added a scan protocol.
