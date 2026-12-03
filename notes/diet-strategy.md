@@ -276,6 +276,24 @@ Loose ends:
 - **Meals that don't split neatly** (sandwiches, stews, breakfast): aim for the three to be present in roughly equal measure and don't fuss.
 - It is an aim, not a boundary. Only the weight is enforced.
 
+#### The core claim
+
+Stated plainly (2026-12-03): the specifics of foods, fats, and macros are mostly noise. Eat protein, weigh everything,
+get a good two-week baseline, cut the weight by 20%, and weight must fall if other habits stay the same.
+
+Assessment (unchecked priors):
+- **The logic holds** (~85%). With the same mix of foods, 20% less food is 20% fewer calories, and a sustained deficit of that size produces weight loss.
+- **Macros as noise:** for fat loss, largely yes (~80%). Trials comparing low-fat and low-carbohydrate diets at similar intake find similar weight loss. Protein is the exception that matters, and it is kept.
+- **"If other habits are maintained" is the condition to watch.** Three things shift without being chosen:
+  1. The mix drifts denser. Hunger pulls toward richer food, with no intent to game the number.
+  2. Movement drops. People fidget and move less when eating less, and the body trims what it burns.
+  3. Needs shrink as weight falls, so the same boundary gives a smaller deficit over time.
+
+  None of these breaks the method. They make the loss smaller and slower than the arithmetic says, and the adjustment rule exists to answer them.
+- **What to expect:** a fixed cut gives a finite loss that tapers, not an endless one. One published rule of thumb puts the eventual change at roughly
+  1 lb per 10 calories a day, about half of it in the first year (~70% that I recall it correctly). For a cut of around 500 calories a day that is
+  roughly 10–12 kg in year one if kept up.
+
 Choices to make:
 - **Per meal or per day?** A per-meal limit needs no running total and is the simpler rule. A daily limit is more flexible but needs a tally.
 - **What crosses the scale?** Meals and snacks. Drinks are not weighed (see below).

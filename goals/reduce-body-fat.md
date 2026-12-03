@@ -75,7 +75,7 @@ Reasoning and design choices are in [Diet strategy](../notes/diet-strategy.md).
 - **Normal food, never optimised for the number.** The weight is a boundary, not a target.
 - **Trim across the plate,** not only the light food.
 - **Fats are used as normal.** No special restriction; the boundary percentage absorbs them.
-- **Aim, not rule:** roughly equal portions of carbohydrate, protein, and vegetables by size.
+- **Aim, not rule:** protein at every meal. Beyond that, the specifics of foods, fats, and macros are treated as noise. (The rule of three remains an optional guide.)
 - **Away from home:** judge by eye and log it as an estimate.
 
 **Protocol: habits**
@@ -115,3 +115,4 @@ Reasoning and design choices are in [Diet strategy](../notes/diet-strategy.md).
 ## Update log
 
 - 2026-12-03: created. Status proposed until the baseline fortnight begins.
+- 2026-12-03: simplified the composition aim to "protein at every meal"; other food specifics treated as noise.
