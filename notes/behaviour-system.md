@@ -76,6 +76,57 @@ Use cues to trigger actions that the higher tools have already made easy.
 - The first question of the experiment loop, "did I do the habit?", is answered by changing the environment, not by resolving to try harder.
 - Candidate behaviour-level SCM: hours per week in active environments, or the share of planned habits done. To test with the seven steps.
 
+## First two supports: a class and a dietitian
+
+Leaning toward (2026-12-03): a class a few days a week, and a nutrition professional to talk with regularly.
+Both sit near the top of the tools list: they are commitments with other people, and the class is also an active environment.
+Claims below are unchecked priors.
+
+### The class
+
+What it has to do for the three targets:
+
+| Target | Needs | So the class should |
+|---|---|---|
+| Lean mass (kg) | Resistance training that gets heavier over time | Include real strength work with loads that are tracked and progressed |
+| VO2 max | Aerobic work, some of it hard | Include conditioning, or leave days free for it |
+| Body fat % | Mostly food | Not be expected to do this job; exercise alone is a weak fat-loss tool (~75%) |
+
+What to look for:
+- **Strength is the priority.** It is the hardest of the three to do well alone, and form coaching matters most for a beginner. Aerobic work (walking, cycling) is easier to add on my own.
+- **Coaching that scales to a beginner.** Small groups or a beginner on-ramp, where someone watches and adjusts. Avoid classes that push everyone to the same intensity.
+- **Booked slots.** Fixed times, sign-up in advance, ideally a fee for late cancellation. That is what turns a class into a commitment.
+- **Close and convenient.** Distance and awkward timing predict dropping out (~75%). A good class nearby beats a great one across town.
+- **People I'd like to see.** Belonging is what keeps attendance going after the novelty fades.
+
+Candidates to trial: small-group strength training, a coached barbell or strength class, a mixed strength-and-conditioning gym with a beginner programme,
+or a personal trainer twice a week for the first two or three months before moving to a group.
+
+Treat the choice as an experiment: try two or three places for a week or two each, and predict in advance which I'll still be attending in three months.
+
+Starting point for the week (to adjust with the coach): 2–3 strength sessions, plus walking or other easy aerobic work on most other days.
+
+### The nutrition professional
+
+- **Look for a registered dietitian (RD or RDN).** That title is licensed and requires clinical training. "Nutritionist" is unregulated in many places (~85%).
+- A dietitian with sports or body-composition experience fits the goal of losing fat while building muscle.
+- **Insurance may cover it.** Many US plans cover dietitian visits; worth one phone call (~65%).
+- **Bring the baseline.** RMR, DEXA, and blood results turn the first session from generic advice into a plan built on my numbers. Book it for after the results arrive.
+- **Regular contact is the point.** Scheduled check-ins are the accountability; the advice itself is the smaller part (~70%).
+- Red flags: sells supplements, promises fast results, insists on one named diet for everyone, talks about detoxes.
+
+What to ask for: a daily energy and protein target based on the RMR and DEXA results, a way of eating I can keep up,
+and a plan for the food environment at home (which ties into the audit below).
+
+### Timing
+
+- Class trials can start now. The baseline tests should still happen soon, before training changes the numbers much.
+- No hard session in the 24 hours before the tests, and none in the days before the blood draw if I'm sore: muscle soreness shifts some blood markers.
+- Dietitian after the baseline results.
+
+Both will start close together, which breaks "one change at a time". That is acceptable here: food mainly moves fat,
+strength work mainly moves lean mass, and aerobic work mainly moves VO2 max, so the three targets still say which part is working.
+
 ## Next step: an environment audit
 
 A one-off task: walk through each layer of my environment and list what currently cues or blocks each target behaviour.
@@ -99,3 +150,4 @@ A one-off task: walk through each layer of my environment and list what currentl
 ## Update log
 
 - 2026-12-03: first draft.
+- 2026-12-03: added the class and dietitian as the first two supports, with selection criteria.
