@@ -252,7 +252,8 @@ Choices to make:
 
   **Preferred (2026-12-03): option 2, with a threshold.** Liquids are weighed too, but only those with significant calories.
   One system, one number, no separate drinks rule.
-  - "Significant" needs a line that takes no thought: **anything other than water, black coffee, plain tea, and zero-calorie drinks goes on the scale.** A splash of milk in coffee is ignored; a latte is weighed.
+  - **The line (decided 2026-12-03): water, black coffee, and unsweetened tea are not weighed. Every other drink is weighed, including any soda, diet or not.**
+    Three exempt drinks are easy to remember, and nothing needs a label check.
   - Drinks are mostly water, so they use up many grams for their calories (a can of soda is about 330 g). The boundary therefore charges them heavily, which pushes in the right direction.
   - **The baseline must use the same rule,** or the 20% cut is measured against the wrong total. If drinks turn out to be a big part of the baseline grams, cutting them is the easiest way to meet the boundary.
 
