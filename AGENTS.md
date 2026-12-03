@@ -11,6 +11,7 @@ A personal knowledge base of health research, written in Markdown. There is no c
 - `reviews/`: dated review notes for the feedback loop (e.g. `2026-12-10-weekly.md`).
 - `records/`: personal records: measurements, test results, the food diary, and local options. This folder is committed and public; the user has chosen to share this information (decided 2026-12-03).
   - `records/profile.md`: age, sex, height, and area. Use it when setting targets or reading results.
+  - Grade new results against `notes/grading-scale.md` and put the grade in the notes column.
   - `records/biomarkers.md`: the log of all measurements, one row each: datetime, type, result, notes. Format and type names are in `templates/biomarkers.md`. When the user reports a measurement, append a row there, using an existing type name.
 - `assets/`: images. `assets/framework.svg` is the workflow diagram shown in the README; update it when the framework's levels or loops change.
 - `templates/`: starting points for notes, sources, goals, reviews, and the biomarker log.
