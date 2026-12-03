@@ -80,6 +80,46 @@ Foods that fill me up for fewer calories, so appetite does the restricting:
 - Weekly waist measurement.
 - Protein grams per day as the one number to count, if I count anything.
 
+## Daily check-in and plan diary
+
+Two linked ideas (2026-12-03): someone texts or calls me each day about yesterday's eating, and I keep a
+diary where each day I decide what I'll eat and note how the previous day went. A sentence or two each.
+
+Why this should work (unchecked priors):
+- **Planning today's food in advance** moves the decision to a calm moment. It is "decide once" at a daily scale.
+- **Reviewing yesterday** is self-monitoring, one of the most consistently supported techniques for weight loss (~80%).
+- **A person on the other end** is what keeps the diary going past the first few weeks. Digital tools with human support hold people better than tools alone (~75%).
+- **Short is the point.** A two-line entry I'll do for a year beats a detailed log I'll drop in a month.
+
+### Diary format
+
+Kept in `private/food-diary.md`. One entry a day, written at the same time and place each day:
+
+```
+2026-12-04
+Yesterday: followed the plan / partly / no. One sentence on what happened and why.
+Today: breakfast ..., lunch ..., dinner ..., snack ... (and anything tricky coming up, with a plan for it)
+```
+
+Rule for bad days: write the entry anyway. An honest "no, and here's why" is the data the experiment loop needs.
+
+### Who checks in
+
+Such services exist. Options, cheapest first, with what I found on 2026-12-03 (prices need confirming):
+
+| Option | What it is | Cost |
+|---|---|---|
+| A friend or family member | I send the two lines daily; they reply | Free; depends on them keeping it up |
+| Insurance-covered telehealth dietitian | Regular video visits plus messaging and meal logging in an app between visits. [Nourish](https://nourish.com/paid) and Fay are examples. Daily messaging is not confirmed for either | Often little or nothing with insurance (provider's claim) |
+| Online nutrition coach with text check-ins | An individual coach who texts daily or several times a week | Roughly $100–$250/month by one [price guide](https://ntro.it.com/how-much-does-a-diet-coach-cost-2025-price-guide); one listing: $150/month for daily texts |
+| Daily accountability coaching services | Services built around a coach reviewing my day every day (e.g. MyBodyTutor, GoalsWon, Coach.me; named from memory, not verified today) | Not confirmed |
+| Claude | A scheduled daily prompt that asks for the two lines, logs them, and summarises the week for review | Already available |
+
+Thoughts on choosing:
+- A human who expects to hear from me is probably stronger accountability than an automated prompt (~70%).
+- The dietitian route does double duty: professional advice and the check-in, possibly covered by insurance. Ask specifically how often they respond between visits.
+- These combine well: the diary is the habit, a daily automated prompt makes sure it gets written, and a human reads it weekly or daily.
+
 ## Is there an SCM for diet?
 
 Calorie counting is the brute-force approach: measure everything. The SCM question is whether one number I can grip would drag the rest along.
@@ -113,3 +153,4 @@ evening snacking, drinks, restaurant and takeaway meals, portions at dinner, eat
 ## Update log
 
 - 2026-12-03: first draft.
+- 2026-12-03: added the daily check-in and plan diary.
